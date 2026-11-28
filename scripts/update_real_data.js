@@ -10,8 +10,8 @@ const realData = {
         majors: [
             { name: "Khoa học máy tính", blocks: ["A00", "A01"], score: 26.45 },
             { name: "Công nghệ thông tin", blocks: ["A00", "A01"], score: 26.40 },
-            { name: "Công nghệ thông tin (CLC)", blocks: ["A00", "A01"], score: 26.25 },
-            { name: "An toàn thông tin", blocks: ["A00", "A01"], score: 26.25 },
+            { name: "Công nghệ thông tin (CLC)", blocks: ["A00", "A01", "X06", "X26"], score: 26.25 },
+            { name: "An toàn thông tin", blocks: ["A00", "A01", "X06", "X26"], score: 26.25 },
             { name: "Báo chí", blocks: ["A00", "A01", "D01"], score: 26.33 },
             { name: "Marketing", blocks: ["A00", "A01", "D01"], score: 26.10 },
             { name: "Thương mại điện tử", blocks: ["A00", "A01", "D01"], score: 26.38 },
@@ -92,7 +92,7 @@ const realData = {
             { name: "Khoa học máy tính", blocks: ["A00", "A01", "D01", "D07", "D90"], score: 29.19 },
             { name: "Khoa học dữ liệu và Trí tuệ nhân tạo", blocks: ["A00", "A01", "D01", "D07", "D90"], score: 29.39 },
             { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01"], score: 28.50 },
-            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01"], score: 28.30 },
+            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "X06", "X26"], score: 28.30 },
             { name: "Kỹ thuật Điều khiển - Tự động hoá", blocks: ["A00", "A01"], score: 28.48 },
             { name: "Kỹ thuật Điện", blocks: ["A00", "A01"], score: 27.80 },
             { name: "Kỹ thuật Điện tử - Viễn thông", blocks: ["A00", "A01"], score: 27.50 },
@@ -110,11 +110,11 @@ const realData = {
     "ĐH Công nghệ - ĐHQGHN": {
         code: "UET",
         majors: [
-            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07"], score: 27.50 },
-            { name: "Khoa học máy tính", blocks: ["A00", "A01"], score: 27.80 },
-            { name: "Trí tuệ nhân tạo", blocks: ["A00", "A01"], score: 28.00 },
-            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01"], score: 27.30 },
-            { name: "An toàn thông tin", blocks: ["A00", "A01"], score: 27.00 },
+            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07", "X06", "X26"], score: 27.50 },
+            { name: "Khoa học máy tính", blocks: ["A00", "A01", "X06", "X26"], score: 27.80 },
+            { name: "Trí tuệ nhân tạo", blocks: ["A00", "A01", "X06", "X26"], score: 28.00 },
+            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01", "X06", "X26"], score: 27.30 },
+            { name: "An toàn thông tin", blocks: ["A00", "A01", "X06", "X26"], score: 27.00 },
             { name: "Mạng máy tính và truyền thông dữ liệu", blocks: ["A00", "A01"], score: 26.80 },
             { name: "Hệ thống thông tin", blocks: ["A00", "A01", "D01"], score: 26.50 },
             { name: "Kỹ thuật Điện tử - Viễn thông", blocks: ["A00", "A01"], score: 26.20 },
@@ -136,7 +136,7 @@ const realData = {
             { name: "Sư phạm Địa lý", blocks: ["C00", "D10", "D15"], score: 25.80 },
             { name: "Giáo dục Tiểu học", blocks: ["A00", "C00", "D01"], score: 27.00 },
             { name: "Giáo dục Mầm non", blocks: ["M00", "M01"], score: 24.50 },
-            { name: "Sư phạm Tin học", blocks: ["A00", "A01"], score: 26.80 },
+            { name: "Sư phạm Tin học", blocks: ["A00", "A01", "X06", "X26"], score: 26.80 },
             { name: "Giáo dục Công dân", blocks: ["C00", "D01"], score: 25.50 },
             { name: "Tâm lý học giáo dục", blocks: ["A00", "C00", "D01"], score: 26.50 }
         ]
@@ -171,10 +171,10 @@ const realData = {
     "Đại học FPT": {
         code: "FPT",
         majors: [
-            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07"], score: 24.50 },
-            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01"], score: 24.80 },
-            { name: "An toàn thông tin", blocks: ["A00", "A01"], score: 24.30 },
-            { name: "Trí tuệ nhân tạo", blocks: ["A00", "A01"], score: 25.00 },
+            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07", "X06", "X26"], score: 24.50 },
+            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01", "X06", "X26"], score: 24.80 },
+            { name: "An toàn thông tin", blocks: ["A00", "A01", "X06", "X26"], score: 24.30 },
+            { name: "Trí tuệ nhân tạo", blocks: ["A00", "A01", "X06", "X26"], score: 25.00 },
             { name: "Quản trị kinh doanh", blocks: ["A00", "A01", "D01"], score: 23.50 },
             { name: "Marketing số", blocks: ["A00", "A01", "D01"], score: 23.80 },
             { name: "Ngôn ngữ Anh", blocks: ["D01", "D14", "D15"], score: 24.00 },

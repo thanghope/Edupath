@@ -77,9 +77,9 @@ const realData2 = {
     "Đại học Công nghiệp Hà Nội": {
         code: "HAUI",
         majors: [
-            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01"], score: 25.80 },
-            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01"], score: 25.50 },
-            { name: "An toàn thông tin", blocks: ["A00", "A01"], score: 25.30 },
+            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "X06", "X26"], score: 25.80 },
+            { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "X06", "X26"], score: 25.50 },
+            { name: "An toàn thông tin", blocks: ["A00", "A01", "X06", "X26"], score: 25.30 },
             { name: "Kỹ thuật điện", blocks: ["A00", "A01"], score: 24.50 },
             { name: "Kỹ thuật điện tử", blocks: ["A00", "A01"], score: 24.30 },
             { name: "Kỹ thuật điều khiển và tự động hóa", blocks: ["A00", "A01"], score: 24.80 },
@@ -115,7 +115,7 @@ const realData2 = {
             { name: "Hệ thống điện", blocks: ["A00", "A01"], score: 24.80 },
             { name: "Năng lượng tái tạo", blocks: ["A00", "A01"], score: 24.50 },
             { name: "Kỹ thuật nhiệt", blocks: ["A00", "A01"], score: 23.80 },
-            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01"], score: 25.30 },
+            { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "X06", "X26"   ], score: 25.30 },
             { name: "Kỹ thuật điều khiển và tự động hóa", blocks: ["A00", "A01"], score: 24.20 },
             { name: "Kỹ thuật điện tử", blocks: ["A00", "A01"], score: 24.00 },
             { name: "Quản trị kinh doanh", blocks: ["A00", "A01", "D01"], score: 23.50 },
