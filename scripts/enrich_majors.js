@@ -5,12 +5,12 @@ const data = JSON.parse(fs.readFileSync('data/universities.json', 'utf8'));
 
 // Define common majors for different university types
 const scienceTechMajors = [
-    { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07"], baseScore: 26 },
-    { name: "Khoa học máy tính", blocks: ["A00", "A01", "D01"], baseScore: 27 },
-    { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01", "D07"], baseScore: 26.5 },
+    { name: "Công nghệ thông tin", blocks: ["A00", "A01", "D01", "D07","X06","X26"], baseScore: 26 },
+    { name: "Khoa học máy tính", blocks: ["A00", "A01", "D01","X06","X26"], baseScore: 27 },
+    { name: "Kỹ thuật phần mềm", blocks: ["A00", "A01", "D01", "D07","X06","X26"], baseScore: 26.5 },
     { name: "Trí tuệ nhân tạo", blocks: ["A00", "A01"], baseScore: 28 },
-    { name: "An toàn thông tin", blocks: ["A00", "A01", "D01"], baseScore: 26 },
-    { name: "Khoa học dữ liệu", blocks: ["A00", "A01", "D01"], baseScore: 27 },
+    { name: "An toàn thông tin", blocks: ["A00", "A01", "D01","X06","X26"], baseScore: 26 },
+    { name: "Khoa học dữ liệu", blocks: ["A00", "A01", "D01","X06","X26"], baseScore: 27 },
     { name: "Kỹ thuật điện tử - viễn thông", blocks: ["A00", "A01"], baseScore: 25 },
     { name: "Kỹ thuật điều khiển và tự động hóa", blocks: ["A00", "A01"], baseScore: 25 },
     { name: "Kỹ thuật cơ điện tử", blocks: ["A00", "A01"], baseScore: 25 },
