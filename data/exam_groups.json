@@ -68,5 +68,10 @@
         "name": "Khối X06",
         "subjects": ["Toán", "Vật lý", "Tin Học"],
         "subject_codes": ["toan", "ly", "tin"]
+    },
+    "X26": {
+        "name": "Khối X26",
+        "subjects": ["Toán", "Tiếng Anh", "Tin Học"],
+        "subject_codes": ["toan", "anh", "tin"]
     }
 }
