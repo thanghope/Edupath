@@ -240,7 +240,33 @@ data.universities.forEach(uni => {
         updatedUnis.push({ name: uni.name, count: uni.majors?.length || 0 });
     }
 });
+// Khối có môn Tin học chỉ tồn tại từ năm 2025
+const TIN_BLOCKS = new Set(['X06', 'X26']);
 
+let fixedYear = 0, removedDup = 0;
+data.universities.forEach(uni => {
+    (uni.majors || []).forEach(major => {
+        if (!major.scores) return;
+
+        // Đổi năm < 2025 của khối X06/X26 thành 2025
+        major.scores.forEach(s => {
+            if (TIN_BLOCKS.has(s.block) && s.year < 2025) {
+                s.year = 2025;
+                fixedYear++;
+            }
+        });
+
+        // Loại bản ghi trùng (cùng khối + năm + phương thức), giữ bản đầu tiên
+        const seen = new Set();
+        major.scores = major.scores.filter(s => {
+            const key = `${s.block}|${s.year}|${s.method}`;
+            if (seen.has(key)) { removedDup++; return false; }
+            seen.add(key);
+            return true;
+        });
+    });
+});
+console.log(`Đã sửa năm ${fixedYear} bản ghi X06/X26, xoá ${removedDup} bản ghi trùng.`);
 fs.writeFileSync('data/universities.json', JSON.stringify(data, null, 2));
 
 console.log(`Updated ${updated} entries from real data.`);
