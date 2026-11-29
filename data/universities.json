@@ -30,15 +30,27 @@
               "method": "THPT"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "X06",
               "score": 28.53,
               "method": "THPT"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "X26",
               "score": 28.53,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 29.12,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D90",
+              "score": 29.11,
               "method": "THPT"
             }
           ]
@@ -77,6 +89,24 @@
               "year": 2024,
               "block": "A01",
               "score": 28.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 29.34,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 29.52,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D90",
+              "score": 29.53,
               "method": "THPT"
             }
           ]
@@ -477,13 +507,13 @@
               "method": "THPT"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "X06",
               "score": 27,
               "method": "THPT"
             },
             {
-              "year": 2024, 
+              "year": 2024,
               "block": "A01",
               "score": 27,
               "method": "THPT"
@@ -524,6 +554,112 @@
               "year": 2024,
               "block": "A01",
               "score": 28,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "BKA-25",
+          "name": "Kỹ thuật phần mềm",
+          "quota": 95,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 28.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 28.36,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 28.44,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "BKA-26",
+          "name": "Công nghệ thông tin",
+          "quota": 114,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 28.42,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 28.24,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 28.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 28.2,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 28.44,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "BKA-27",
+          "name": "Kỹ thuật Điều khiển - Tự động hoá",
+          "quota": 118,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 28.4,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 28.46,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "BKA-28",
+          "name": "Công nghệ Sinh học",
+          "quota": 107,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.13,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 26.32,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 26.18,
               "method": "THPT"
             }
           ]
@@ -682,6 +818,12 @@
               "block": "D01",
               "score": 27.2,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 28.17,
+              "method": "THPT"
             }
           ]
         },
@@ -768,6 +910,12 @@
               "year": 2024,
               "block": "D01",
               "score": 27.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D14",
+              "score": 27.61,
               "method": "THPT"
             }
           ]
@@ -897,13 +1045,13 @@
               "method": "THPT"
             },
             {
-             "year": 2024,
+              "year": 2025,
               "block": "X06",
               "score": 27.2,
               "method": "THPT"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "X26",
               "score": 27.2,
               "method": "THPT"
@@ -974,6 +1122,75 @@
               "year": 2024,
               "block": "D07",
               "score": 24,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "FTU-17",
+          "name": "Kiểm toán",
+          "quota": 206,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.66,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.69,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "FTU-18",
+          "name": "Khoa học dữ liệu",
+          "quota": 100,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 27.46,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "FTU-19",
+          "name": "Công nghệ thông tin",
+          "quota": 187,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.28,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.43,
               "method": "THPT"
             }
           ]
@@ -1058,6 +1275,12 @@
               "block": "D01",
               "score": 27.5,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 27.99,
+              "method": "THPT"
             }
           ]
         },
@@ -1107,6 +1330,12 @@
               "year": 2024,
               "block": "D01",
               "score": 28.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 27.92,
               "method": "THPT"
             }
           ]
@@ -1304,7 +1533,7 @@
               "method": "THPT"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "X06",
               "score": 27,
               "method": "THPT"
@@ -1391,6 +1620,144 @@
               "method": "THPT"
             }
           ]
+        },
+        {
+          "code": "NEU-17",
+          "name": "Logistics và Quản lý chuỗi cung ứng",
+          "quota": 61,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 28.24,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 28.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 28.05,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "NEU-18",
+          "name": "Khoa học dữ liệu",
+          "quota": 190,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.82,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.84,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "NEU-19",
+          "name": "Công nghệ thông tin",
+          "quota": 228,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.6,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "NEU-20",
+          "name": "Ngôn ngữ Anh",
+          "quota": 130,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D14",
+              "score": 27.32,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D15",
+              "score": 27.35,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "NEU-21",
+          "name": "Kinh tế",
+          "quota": 167,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.31,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.36,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "NEU-22",
+          "name": "Thống kê kinh tế",
+          "quota": 232,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.49,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.6,
+              "method": "THPT"
+            }
+          ]
         }
       ]
     },
@@ -1448,6 +1815,12 @@
               "year": 2024,
               "block": "B00",
               "score": 25.46,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.29,
               "method": "THPT"
             }
           ]
@@ -2573,6 +2946,81 @@
               "method": "THPT"
             }
           ]
+        },
+        {
+          "code": "HVTC-14",
+          "name": "Thuế",
+          "quota": 125,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.48,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.59,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "HVTC-15",
+          "name": "Hải quan",
+          "quota": 179,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.34,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.32,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.2,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "HVTC-16",
+          "name": "Marketing",
+          "quota": 202,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.61,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.57,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.61,
+              "method": "THPT"
+            }
+          ]
         }
       ]
     },
@@ -2622,6 +3070,18 @@
               "year": 2024,
               "block": "A01",
               "score": 25.85,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 26.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 26.1,
               "method": "THPT"
             }
           ]
@@ -2843,6 +3303,12 @@
               "block": "D01",
               "score": 25,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.12,
+              "method": "THPT"
             }
           ]
         },
@@ -2905,6 +3371,257 @@
               "year": 2024,
               "block": "A01",
               "score": 26.15,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-16",
+          "name": "Công nghệ thông tin (CLC)",
+          "quota": 116,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.13,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.34,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 26.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 26.36,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-17",
+          "name": "Báo chí",
+          "quota": 187,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.35,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.33,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-18",
+          "name": "Thiết kế đồ họa",
+          "quota": 154,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.78,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.74,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.89,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-19",
+          "name": "Tài chính - Ngân hàng",
+          "quota": 118,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.58,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.58,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.48,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-20",
+          "name": "Khoa học dữ liệu",
+          "quota": 83,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.23,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-21",
+          "name": "Hệ thống thông tin",
+          "quota": 232,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.03,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-22",
+          "name": "Công nghệ Internet vạn vật (IoT)",
+          "quota": 229,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.36,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.48,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-23",
+          "name": "Công nghệ kỹ thuật điện, điện tử",
+          "quota": 239,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.39,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-24",
+          "name": "Kỹ thuật Robot và Trí tuệ nhân tạo",
+          "quota": 239,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.93,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-25",
+          "name": "Công nghệ tài chính (Fintech)",
+          "quota": 195,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.72,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.66,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.76,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-26",
+          "name": "Logistics và Quản lý chuỗi cung ứng",
+          "quota": 184,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.01,
               "method": "THPT"
             }
           ]
@@ -3605,6 +4322,18 @@
               "block": "D01",
               "score": 26.29,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D14",
+              "score": 28.52,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D15",
+              "score": 28.42,
+              "method": "THPT"
             }
           ]
         },
@@ -3642,6 +4371,12 @@
               "year": 2024,
               "block": "D01",
               "score": 28.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.02,
               "method": "THPT"
             }
           ]
@@ -3719,6 +4454,12 @@
               "block": "D01",
               "score": 26.5,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.49,
+              "method": "THPT"
             }
           ]
         },
@@ -3794,6 +4535,81 @@
               "year": 2024,
               "block": "D01",
               "score": 25.5,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "HNUE-20",
+          "name": "Sư phạm Vật lý",
+          "quota": 235,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.29,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.23,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "HNUE-21",
+          "name": "Sư phạm Địa lý",
+          "quota": 188,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 25.65,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D10",
+              "score": 25.77,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D15",
+              "score": 25.74,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "HNUE-22",
+          "name": "Sư phạm Tin học",
+          "quota": 237,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.71,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 26.73,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 26.95,
               "method": "THPT"
             }
           ]
@@ -6068,6 +6884,30 @@
               "block": "A01",
               "score": 27.8,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.49,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 27.48,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 27.39,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 27.53,
+              "method": "THPT"
             }
           ]
         },
@@ -6087,6 +6927,18 @@
               "block": "A01",
               "score": 27.58,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 27.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 27.94,
+              "method": "THPT"
             }
           ]
         },
@@ -6105,6 +6957,18 @@
               "year": 2024,
               "block": "A01",
               "score": 27.12,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 28.02,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 28.09,
               "method": "THPT"
             }
           ]
@@ -6162,6 +7026,12 @@
               "year": 2024,
               "block": "A01",
               "score": 26.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.4,
               "method": "THPT"
             }
           ]
@@ -6282,6 +7152,112 @@
               "year": 2024,
               "block": "B00",
               "score": 24.5,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "UET-13",
+          "name": "Kỹ thuật phần mềm",
+          "quota": 198,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.39,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 27.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 27.28,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 27.33,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 27.17,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "UET-14",
+          "name": "An toàn thông tin",
+          "quota": 124,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 27.02,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 27.04,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 27.1,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "UET-15",
+          "name": "Kỹ thuật Điện tử - Viễn thông",
+          "quota": 146,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.06,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.2,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "UET-16",
+          "name": "Công nghệ kỹ thuật Cơ điện tử",
+          "quota": 118,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 26.1,
               "method": "THPT"
             }
           ]
@@ -9396,6 +10372,24 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 24.58,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 24.45,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 24.41,
+              "method": "THPT"
             }
           ]
         },
@@ -9421,6 +10415,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 24.82,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 24.83,
+              "method": "THPT"
             }
           ]
         },
@@ -9440,6 +10446,18 @@
               "block": "A01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 24.38,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 24.19,
+              "method": "THPT"
             }
           ]
         },
@@ -9458,6 +10476,18 @@
               "year": 2024,
               "block": "A01",
               "score": 21,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 24.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 25.04,
               "method": "THPT"
             }
           ]
@@ -9697,6 +10727,50 @@
               "year": 2024,
               "block": "D04",
               "score": 21,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "FPT-16",
+          "name": "Marketing số",
+          "quota": 60,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 23.74,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 23.71,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 23.85,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "FPT-17",
+          "name": "Truyền thông đa phương tiện",
+          "quota": 69,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 23.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 22.99,
               "method": "THPT"
             }
           ]
@@ -19616,6 +20690,18 @@
               "block": "D90",
               "score": 25.48,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 26.2,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 26.4,
+              "method": "THPT"
             }
           ]
         },
@@ -19929,6 +21015,18 @@
               "year": 2025,
               "block": "A01",
               "score": 26.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 26.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 26.38,
               "method": "THPT"
             }
           ]
