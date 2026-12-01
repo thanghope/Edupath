@@ -26082,13 +26082,13 @@
             {
               "year": 2025,
               "block": "A01",
-              "score": 26.95701824768727,
+              "score": 26.95,
               "method": "THPT"
             },
             {
               "year": 2025,
               "block": "D01",
-              "score": 25.980173447993735,
+              "score": 25.98,
               "method": "THPT"
             },
             {
@@ -26113,13 +26113,13 @@
             {
               "year": 2025,
               "block": "D01",
-              "score": 25.437690356684836,
+              "score": 25.43,
               "method": "THPT"
             },
             {
               "year": 2025,
               "block": "D04",
-              "score": 24.80697010840879,
+              "score": 24.8,
               "method": "THPT"
             }
           ]
@@ -26132,13 +26132,13 @@
             {
               "year": 2025,
               "block": "D01",
-              "score": 26.544798441802985,
+              "score": 26.5,
               "method": "THPT"
             },
             {
               "year": 2025,
               "block": "D06",
-              "score": 25.814403570362455,
+              "score": 25.8,
               "method": "THPT"
             }
           ]
@@ -26652,7 +26652,7 @@
             {
               "year": 2025,
               "block": "D01",
-              "score": 35,
+              "score": 25,
               "method": "THPT"
             },
             {
