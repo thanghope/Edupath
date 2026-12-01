@@ -1,6 +1,7 @@
 {
   "universities": [
-    {
+    { 
+      "_comment": "==== University 1 ====",
       "code": "BKA",
       "name": "Đại học Bách Khoa Hà Nội",
       "type": "Công lập",
@@ -863,7 +864,8 @@
         }
       ]
     },
-    {
+    { 
+      "_comment": "==== University 2 ====",
       "code": "NTH",
       "name": "Đại học Ngoại thương",
       "type": "Công lập",
@@ -1475,6 +1477,7 @@
       ]
     },
     {
+      "_comment": "==== University 3 ====",
       "code": "KHA",
       "name": "Đại học Kinh tế Quốc dân",
       "type": "Công lập",
@@ -2221,6 +2224,7 @@
       ]
     },
     {
+      "_comment": "==== University 4 ====",
       "code": "YHN",
       "name": "Đại học Y Hà Nội",
       "type": "Công lập",
@@ -2453,7 +2457,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 5 ====",
       "code": "TMA",
       "name": "Đại học Thương mại",
       "type": "Công lập",
@@ -4956,7 +4960,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 6 ====",
       "code": "XDA",
       "name": "Đại học Xây dựng Hà Nội",
       "type": "Công lập",
@@ -5248,7 +5252,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 7 ====",
       "code": "TLA",
       "name": "Đại học Thủy lợi",
       "type": "Công lập",
@@ -5476,7 +5480,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 8 ====",
       "code": "SPH",
       "name": "Đại học Sư phạm Hà Nội",
       "type": "Công lập",
@@ -5976,7 +5980,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 9 ====",
       "code": "SP2",
       "name": "Đại học Sư phạm Hà Nội 2",
       "type": "Công lập",
@@ -6667,7 +6671,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 10 ====",
       "code": "GHA",
       "name": "Đại học Giao thông Vận tải",
       "type": "Công lập",
@@ -6977,7 +6981,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 11 ====",
       "code": "UTT",
       "name": "Đại học Công nghệ Giao thông Vận tải",
       "type": "Công lập",
@@ -7186,7 +7190,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 12 ====",
       "code": "LPH",
       "name": "Đại học Luật Hà Nội",
       "type": "Công lập",
@@ -7655,7 +7659,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 13 ====",
       "code": "MDA",
       "name": "Đại học Mỏ - Địa chất",
       "type": "Công lập",
@@ -7877,7 +7881,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 14 ====",
       "code": "HANU",
       "name": "Đại học Hà Nội",
       "type": "Công lập",
@@ -10110,7 +10114,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 15 ====",
       "code": "DHU",
       "name": "Đại học Huế",
       "type": "Công lập",
@@ -10582,7 +10586,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 16 ====",
       "code": "DMS",
       "name": "Đại học Tài chính - Marketing",
       "type": "Công lập",
@@ -10872,7 +10876,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 17 ====",
       "code": "YDS",
       "name": "Đại học Y Dược TP.HCM",
       "type": "Công lập",
@@ -11299,7 +11303,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 18 ====",
       "code": "TCT",
       "name": "Đại học Cần Thơ",
       "type": "Công lập",
@@ -11616,7 +11620,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 19 ====",
       "code": "YTB",
       "name": "Đại học Y Dược Thái Bình",
       "type": "Công lập",
@@ -11721,7 +11725,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 20 ====",
       "code": "HDMC",
       "name": "Đại học Kỹ thuật Y tế Hải Dương",
       "type": "Công lập",
@@ -11807,7 +11811,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 21 ====", 
       "code": "FPT",
       "name": "Đại học FPT",
       "type": "Tư thục",
@@ -12240,7 +12244,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 22 ====",
       "code": "PKA",
       "name": "Đại học Phenikaa",
       "type": "Tư thục",
@@ -12700,7 +12704,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 23 ====",
       "code": "VLU",
       "name": "Đại học Văn Lang",
       "type": "Tư thục",
@@ -13036,7 +13040,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 24 ====",
       "code": "NTT",
       "name": "Đại học Nguyễn Tất Thành",
       "type": "Tư thục",
@@ -13342,7 +13346,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 25 ====",
       "code": "HIU",
       "name": "Đại học Quốc tế Hồng Bàng",
       "type": "Tư thục",
@@ -13584,7 +13588,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 26 ====",
       "code": "HSU",
       "name": "Đại học Hoa Sen",
       "type": "Tư thục",
@@ -13956,7 +13960,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 27 ====",
       "code": "SIU",
       "name": "Đại học Quốc tế Sài Gòn",
       "type": "Tư thục",
@@ -14269,7 +14273,7 @@
         }
       ]
     },
-    {
+   {
       "code": "ARMY-SCI",
       "name": "Học viện Khoa học Quân sự",
       "type": "Quân đội",
@@ -14290,6 +14294,18 @@
               "year": 2024,
               "block": "D01",
               "score": 27,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam)",
+              "score": 27.35,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ)",
+              "score": 30,
               "method": "THPT"
             }
           ]
@@ -14316,6 +14332,42 @@
               "block": "D15",
               "score": 26.5,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam)",
+              "score": 26.38,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ)",
+              "score": 28.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Hệ dân sự)",
+              "score": 19,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nam)",
+              "score": 27.49,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nữ)",
+              "score": 29.76,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Hệ dân sự)",
+              "score": 20.8,
+              "method": "THPT"
             }
           ]
         },
@@ -14334,6 +14386,54 @@
               "year": 2024,
               "block": "D04",
               "score": 25,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam)",
+              "score": 24.68,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D04 (Nam)",
+              "score": 24.68,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ)",
+              "score": 28.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D04 (Nữ)",
+              "score": 28.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Hệ dân sự)",
+              "score": 20.81,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D04 (Hệ dân sự)",
+              "score": 20.81,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Hệ dân sự)",
+              "score": 21.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D04 (Hệ dân sự)",
+              "score": 21.5,
               "method": "THPT"
             }
           ]
@@ -14367,6 +14467,78 @@
               "block": "D01",
               "score": 24,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam)",
+              "score": 24.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D02 (Nam)",
+              "score": 24.19,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ)",
+              "score": 29.17,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D02 (Nữ)",
+              "score": 29.17,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Hệ dân sự)",
+              "score": 19.38,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "D02 (Hệ dân sự)",
+              "score": 19.38,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nam)",
+              "score": 26.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D02 (Nam)",
+              "score": 26.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nữ)",
+              "score": 27.32,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D02 (Nữ)",
+              "score": 27.32,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Hệ dân sự)",
+              "score": 17.3,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D02 (Hệ dân sự)",
+              "score": 17.3,
+              "method": "THPT"
             }
           ]
         },
@@ -14385,6 +14557,61 @@
               "year": 2024,
               "block": "D03",
               "score": 24,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "MoD-7",
+          "name": "Trinh sát kỹ thuật",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00 (Nam miền Bắc)",
+              "score": 26.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01 (Nam miền Bắc)",
+              "score": 26.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nam miền Nam)",
+              "score": 26.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A01 (Nam miền Nam)",
+              "score": 26.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam miền Bắc)",
+              "score": 27.61,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01 (Nam miền Bắc)",
+              "score": 27.61,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam miền Nam)",
+              "score": 26.03,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01 (Nam miền Nam)",
+              "score": 26.03,
               "method": "THPT"
             }
           ]
@@ -14531,7 +14758,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 28 ====",
       "code": "UAIC",
       "name": "Đại học Mỹ thuật Công nghiệp",
       "type": "Công lập",
@@ -14660,7 +14887,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 29 ====",
       "code": "DAU",
       "name": "Đại học Kiến trúc Đà Nẵng",
       "type": "Công lập",
@@ -14966,7 +15193,7 @@
         }
       ]
     },
-    {
+    {"_comment": "==== University 30 ====",
       "code": "HLU",
       "name": "Đại học Hạ Long",
       "type": "Công lập",
@@ -20587,7 +20814,7 @@
         }
       ]
     },
-    {
+{
       "code": "ANV",
       "name": "Học viện An ninh Nhân dân",
       "type": "Công an",
@@ -20596,7 +20823,7 @@
         {
           "code": "APSS-1",
           "name": "Nghiệp vụ An ninh",
-          "quota": 157,
+          "quota": 250,
           "scores": [
             {
               "year": 2024,
@@ -20615,6 +20842,78 @@
               "block": "D01",
               "score": 26.5,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nam - Vùng 2)",
+              "score": 24.63,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "C00 (Nam - Vùng 2)",
+              "score": 24.63,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam - Vùng 2)",
+              "score": 24.63,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nữ - Vùng 2)",
+              "score": 26.09,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "C00 (Nữ - Vùng 2)",
+              "score": 26.09,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ - Vùng 2)",
+              "score": 26.09,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam - Phía Bắc)",
+              "score": 21.23,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "C00 (Nam - Phía Bắc)",
+              "score": 21.23,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nam - Phía Bắc)",
+              "score": 21.23,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nữ - Phía Bắc)",
+              "score": 24.3,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "C00 (Nữ - Phía Bắc)",
+              "score": 24.3,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nữ - Phía Bắc)",
+              "score": 24.3,
+              "method": "THPT + ĐGNL BCA"
             }
           ]
         },
@@ -20703,7 +21002,7 @@
         {
           "code": "APSS-6",
           "name": "Công nghệ thông tin",
-          "quota": 148,
+          "quota": 100,
           "scores": [
             {
               "year": 2024,
@@ -20716,12 +21015,133 @@
               "block": "A01",
               "score": 25.5,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nam - Toàn quốc)",
+              "score": 21.98,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A01 (Nam - Toàn quốc)",
+              "score": 21.98,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam - Toàn quốc)",
+              "score": 22.23,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A01 (Nam - Toàn quốc)",
+              "score": 22.23,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "X26 (Nam - Toàn quốc)",
+              "score": 22.23,
+              "method": "THPT + ĐGNL BCA"
+            }
+          ]
+        },
+        {
+          "code": "APSS-7",
+          "name": "An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
+          "quota": 150,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00 (Nam - Phía Bắc)",
+              "score": 24.48,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A01 (Nam - Phía Bắc)",
+              "score": 24.48,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nữ - Phía Bắc)",
+              "score": 24.69,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A01 (Nữ - Phía Bắc)",
+              "score": 24.69,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nam - Phía Nam)",
+              "score": 20.63,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nữ - Phía Nam)",
+              "score": 24.15,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam - Phía Bắc)",
+              "score": 19.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A01 (Nam - Phía Bắc)",
+              "score": 19.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "X26 (Nam - Phía Bắc)",
+              "score": 19.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nữ - Phía Bắc)",
+              "score": 24.07,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A01 (Nữ - Phía Bắc)",
+              "score": 24.07,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "X26 (Nữ - Phía Bắc)",
+              "score": 24.07,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam - Phía Nam)",
+              "score": 21.33,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nữ - Phía Nam)",
+              "score": 23.07,
+              "method": "THPT + ĐGNL BCA"
             }
           ]
         }
       ]
     },
-    {
+{
       "code": "HPC",
       "name": "Học viện Cảnh sát Nhân dân",
       "type": "Công an",
@@ -20730,7 +21150,7 @@
         {
           "code": "PPA-1",
           "name": "Nghiệp vụ Cảnh sát",
-          "quota": 159,
+          "quota": 400,
           "scores": [
             {
               "year": 2024,
@@ -20749,6 +21169,78 @@
               "block": "D01",
               "score": 26,
               "method": "THPT"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nam - Vùng 2)",
+              "score": 23.71,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "C00 (Nam - Vùng 2)",
+              "score": 23.71,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nam - Vùng 2)",
+              "score": 23.71,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "A00 (Nữ - Vùng 2)",
+              "score": 26.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "C00 (Nữ - Vùng 2)",
+              "score": 26.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2025,
+              "block": "D01 (Nữ - Vùng 2)",
+              "score": 26.01,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nam)",
+              "score": 21.61,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "C00 (Nam)",
+              "score": 21.61,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nam)",
+              "score": 21.61,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "A00 (Nữ)",
+              "score": 24.42,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "C00 (Nữ)",
+              "score": 24.42,
+              "method": "THPT + ĐGNL BCA"
+            },
+            {
+              "year": 2026,
+              "block": "D01 (Nữ)",
+              "score": 24.42,
+              "method": "THPT + ĐGNL BCA"
             }
           ]
         },
