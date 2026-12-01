@@ -931,7 +931,19 @@
             },
             {
               "year": 2026,
-              "block": "A01/D01/D07",
+              "block": "A01",
+              "score": 25.6,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.6,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 25.6,
               "method": "THPT"
             }
@@ -1436,7 +1448,25 @@
           "scores": [
             {
               "year": 2026,
-              "block": "A01/D01/D06/D07",
+              "block": "A01",
+              "score": 26.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 26.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D06",
+              "score": 26.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 26.9,
               "method": "THPT"
             }
@@ -1500,7 +1530,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 25.89,
               "method": "THPT"
             }
@@ -1537,7 +1585,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.89,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 25.89,
               "method": "THPT"
             }
@@ -1674,7 +1740,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 27.3,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 27.3,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 27.3,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 27.3,
               "method": "THPT"
             }
@@ -1705,7 +1789,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 28.84,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 28.84,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 28.84,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 28.84,
               "method": "THPT"
             }
@@ -1961,7 +2063,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 25.68,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.68,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.68,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 25.68,
               "method": "THPT"
             }
@@ -2043,7 +2163,25 @@
           "scores": [
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 28.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 28.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 28.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 28.01,
               "method": "THPT"
             }
@@ -2056,7 +2194,25 @@
           "scores": [
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 27.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 27.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 27.09,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 27.09,
               "method": "THPT"
             }
@@ -3541,6 +3697,30 @@
               "block": "D01",
               "score": 26.4,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.0,
+              "method": "THPT"
             }
           ]
         },
@@ -3571,6 +3751,30 @@
               "year": 2025,
               "block": "X26",
               "score": 26.1,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.22,
               "method": "THPT"
             }
           ]
@@ -3616,6 +3820,36 @@
               "block": "D01",
               "score": 26.1,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.56,
+              "method": "THPT"
             }
           ]
         },
@@ -3635,6 +3869,30 @@
               "block": "A01",
               "score": 26.05,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 26.91,
+              "method": "THPT"
             }
           ]
         },
@@ -3653,6 +3911,30 @@
               "year": 2024,
               "block": "A01",
               "score": 25.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.18,
               "method": "THPT"
             }
           ]
@@ -3679,6 +3961,36 @@
               "block": "D01",
               "score": 25.2,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.75,
+              "method": "THPT"
             }
           ]
         },
@@ -3703,6 +4015,36 @@
               "year": 2024,
               "block": "D01",
               "score": 25.8,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.75,
               "method": "THPT"
             }
           ]
@@ -3729,6 +4071,36 @@
               "block": "D01",
               "score": 25,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.47,
+              "method": "THPT"
             }
           ]
         },
@@ -3753,6 +4125,36 @@
               "year": 2024,
               "block": "D01",
               "score": 25.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 21.93,
               "method": "THPT"
             }
           ]
@@ -3798,6 +4200,36 @@
               "block": "A01",
               "score": 26.12,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.54,
+              "method": "THPT"
             }
           ]
         },
@@ -3841,6 +4273,30 @@
               "year": 2024,
               "block": "A01",
               "score": 26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.0,
               "method": "THPT"
             }
           ]
@@ -3892,6 +4348,30 @@
               "block": "X26",
               "score": 26.36,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 21.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 21.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 21.0,
+              "method": "THPT"
             }
           ]
         },
@@ -3916,6 +4396,36 @@
               "year": 2025,
               "block": "D01",
               "score": 26.33,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.0,
               "method": "THPT"
             }
           ]
@@ -3942,6 +4452,36 @@
               "block": "D01",
               "score": 25.89,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.9,
+              "method": "THPT"
             }
           ]
         },
@@ -3967,6 +4507,36 @@
               "block": "D01",
               "score": 25.48,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.23,
+              "method": "THPT"
             }
           ]
         },
@@ -3985,6 +4555,30 @@
               "year": 2025,
               "block": "A01",
               "score": 26.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 26.0,
               "method": "THPT"
             }
           ]
@@ -4043,6 +4637,30 @@
               "block": "A01",
               "score": 25.39,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.87,
+              "method": "THPT"
             }
           ]
         },
@@ -4087,6 +4705,36 @@
               "block": "D01",
               "score": 25.76,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.23,
+              "method": "THPT"
             }
           ]
         },
@@ -4111,6 +4759,197 @@
               "year": 2025,
               "block": "D01",
               "score": 26.01,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.44,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7480102",
+          "name": "Kỹ thuật dữ liệu",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.7,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7510301VM",
+          "name": "Công nghệ vi mạch bán dẫn",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.64,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7520207AT",
+          "name": "Trí tuệ nhân tạo vạn vật (AIoT)",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.47,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7340115QH",
+          "name": "Quan hệ công chúng",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.26,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7480201VJ",
+          "name": "Công nghệ thông tin Việt - Nhật",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 21.22,
               "method": "THPT"
             }
           ]
@@ -5304,7 +6143,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/A01/D01/D07",
+              "block": "A00",
+              "score": 27.51,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 27.51,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 27.51,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 27.51,
               "method": "THPT"
             }
@@ -10192,6 +11049,42 @@
               "year": 2024,
               "block": "A01",
               "score": 27.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 26.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 26.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 26.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 26.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 26.55,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 26.55,
               "method": "THPT"
             }
           ]
@@ -20958,6 +21851,30 @@
               "block": "D90",
               "score": 27.67,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.0,
+              "method": "THPT"
             }
           ]
         },
@@ -20995,6 +21912,30 @@
               "block": "D07",
               "score": 20.55,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 26.91,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 26.91,
+              "method": "THPT"
             }
           ]
         },
@@ -21031,6 +21972,30 @@
               "year": 2025,
               "block": "D07",
               "score": 24.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.18,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.18,
               "method": "THPT"
             }
           ]
@@ -21149,6 +22114,36 @@
               "block": "D10",
               "score": 21.28,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.47,
+              "method": "THPT"
             }
           ]
         },
@@ -21191,6 +22186,36 @@
               "year": 2025,
               "block": "D10",
               "score": 22.15,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 21.93,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 21.93,
               "method": "THPT"
             }
           ]
@@ -21283,6 +22308,30 @@
               "year": 2025,
               "block": "X26",
               "score": 26.4,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.22,
               "method": "THPT"
             }
           ]
@@ -21382,6 +22431,36 @@
               "block": "A01",
               "score": 26.26,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.54,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.54,
+              "method": "THPT"
             }
           ]
         },
@@ -21424,6 +22503,36 @@
               "year": 2025,
               "block": "D10",
               "score": 23.03,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.56,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.56,
               "method": "THPT"
             }
           ]
@@ -21468,6 +22577,36 @@
               "block": "D10",
               "score": 24.02,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.75,
+              "method": "THPT"
             }
           ]
         },
@@ -21504,6 +22643,30 @@
               "year": 2025,
               "block": "D90",
               "score": 23.37,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.0,
               "method": "THPT"
             }
           ]
@@ -21579,6 +22742,36 @@
               "block": "D10",
               "score": 23.15,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.23,
+              "method": "THPT"
             }
           ]
         },
@@ -21610,6 +22803,36 @@
               "block": "X26",
               "score": 26.38,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.0,
+              "method": "THPT"
             }
           ]
         },
@@ -21634,6 +22857,36 @@
               "year": 2025,
               "block": "D01",
               "score": 26.42,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.9,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.9,
               "method": "THPT"
             }
           ]
@@ -21679,6 +22932,30 @@
               "block": "A01",
               "score": 26.28,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 26.0,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 26.0,
+              "method": "THPT"
             }
           ]
         },
@@ -21716,6 +22993,30 @@
               "year": 2025,
               "block": "A01",
               "score": 25.36,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.87,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.87,
               "method": "THPT"
             }
           ]
@@ -21761,6 +23062,36 @@
               "block": "D01",
               "score": 25.68,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.23,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.23,
+              "method": "THPT"
             }
           ]
         },
@@ -21785,6 +23116,234 @@
               "year": 2025,
               "block": "D01",
               "score": 26.07,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.44,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.44,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "PTIT-7",
+          "name": "Công nghệ đa phương tiện",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.75,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.75,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7480102",
+          "name": "Kỹ thuật dữ liệu",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 23.7,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 23.7,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7510301VM",
+          "name": "Công nghệ vi mạch bán dẫn",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 25.64,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 25.64,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7520207AT",
+          "name": "Trí tuệ nhân tạo vạn vật (AIoT)",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 24.47,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 24.47,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7340115QH",
+          "name": "Quan hệ công chúng",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 22.26,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 22.26,
+              "method": "THPT"
+            }
+          ]
+        },
+        {
+          "code": "7480201VJ",
+          "name": "Công nghệ thông tin Việt - Nhật",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 21.22,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 21.22,
               "method": "THPT"
             }
           ]
@@ -28662,7 +30221,25 @@
             },
             {
               "year": 2026,
-              "block": "A00/B00/B08/D07",
+              "block": "A00",
+              "score": 20.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 20.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "B08",
+              "score": 20.5,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
               "score": 20.5,
               "method": "THPT"
             }
@@ -28973,7 +30550,13 @@
           "scores": [
             {
               "year": 2026,
-              "block": "A00/A01",
+              "block": "A00",
+              "score": 23.25,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
               "score": 23.25,
               "method": "THPT"
             }
@@ -28986,7 +30569,13 @@
           "scores": [
             {
               "year": 2026,
-              "block": "A00/A01",
+              "block": "A00",
+              "score": 22.25,
+              "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
               "score": 22.25,
               "method": "THPT"
             }
