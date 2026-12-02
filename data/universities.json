@@ -14618,81 +14618,207 @@
         }
       ]
     },
+{
+  "code": "VWU",
+  "name": "Học viện Phụ nữ Việt Nam",
+  "type": "Công lập",
+  "location": "Hà Nội",
+  "majors": [
     {
-      "code": "VWU",
-      "name": "Học viện Phụ nữ Việt Nam",
-      "type": "Công lập",
-      "location": "Hà Nội",
-      "majors": [
+      "code": "VWA-1",
+      "name": "Công tác xã hội",
+      "quota": 207,
+      "scores": [
         {
-          "code": "VWA-1",
-          "name": "Công tác xã hội",
-          "quota": 207,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "C00",
-              "score": 22,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 22,
-              "method": "THPT"
-            }
-          ]
+          "year": 2024,
+          "block": "C00",
+          "score": 22,
+          "method": "THPT"
         },
         {
-          "code": "VWA-2",
-          "name": "Quản trị kinh doanh",
-          "quota": 128,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 21.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 21.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 21.5,
-              "method": "THPT"
-            }
-          ]
+          "year": 2024,
+          "block": "D01",
+          "score": 22,
+          "method": "THPT"
         },
         {
-          "code": "VWA-3",
-          "name": "Kế toán",
-          "quota": 219,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 21,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 21,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 21,
-              "method": "THPT"
-            }
-          ]
+          "year": 2025,
+          "block": "A00",
+          "score": 24.17,
+          "method": "THPT"
         },
+        {
+          "year": 2025,
+          "block": "C00",
+          "score": 24.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01",
+          "score": 24.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D14",
+          "score": 24.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D15",
+          "score": 24.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C00",
+          "score": 24,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C03",
+          "score": 24.5,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01",
+          "score": 25,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D14",
+          "score": 24.5,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D15",
+          "score": 24.5,
+          "method": "THPT"
+        }
+      ]
+    },
+    {
+      "code": "VWA-2",
+      "name": "Quản trị kinh doanh",
+      "quota": 128,
+      "scores": [
+        {
+          "year": 2024,
+          "block": "A00",
+          "score": 21.5,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01",
+          "score": 21.5,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01",
+          "score": 21.5,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A00",
+          "score": 23.93,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A01",
+          "score": 23.93,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "C00",
+          "score": 24.93,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01",
+          "score": 23.93,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A00",
+          "score": 24.52,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A01",
+          "score": 24.02,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C00",
+          "score": 24.52,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C03",
+          "score": 24.02,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01",
+          "score": 24.52,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D14",
+          "score": 24.02,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D15",
+          "score": 24.02,
+          "method": "THPT"
+        }
+      ]
+    },
+    {
+      "code": "VWA-3",
+      "name": "Kế toán",
+      "quota": 219,
+      "scores": [
+        {
+          "year": 2024,
+          "block": "A00",
+          "score": 21,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01",
+          "score": 21,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01",
+          "score": 21,
+          "method": "THPT"
+        }
+      ]
+    },
         {
           "code": "VWA-4",
           "name": "Luật",
