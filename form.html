@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Cổng khảo sát thực nghiệm EduPath">
+
+    <title>Khảo sát thực nghiệm | EduPath</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="stylesheet" href="css/main.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background: #f7f8fa;
+            color: #172b4d;
+        }
+
+        /* NAVIGATION */
+        .survey-nav {
+            background: #ffffff;
+            border-bottom: 1px solid #e8ebf0;
+        }
+
+        .survey-nav-inner {
+            max-width: 1200px;
+            margin: auto;
+            padding: 17px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .survey-logo {
+            font-family: var(--font-serif);
+            font-size: 25px;
+            font-weight: 700;
+            color: #10254a;
+            text-decoration: none;
+        }
+
+        .survey-logo span {
+            color: #c9a34a;
+        }
+
+        .back-link {
+            color: #52627a;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .back-link:hover {
+            color: #c49b3c;
+        }
+
+        /* MAIN */
+        .survey-main {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 85px 24px 100px;
+        }
+
+        .survey-heading {
+            max-width: 720px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: #2e2ca1;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .survey-heading h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(32px, 5vw, 44px);
+            font-weight: 700;
+            line-height: 1.3;
+            color: #14294d;
+            margin-bottom: 18px;
+        }
+
+        .survey-heading h1 span {
+            color: #c5a04c;
+        }
+
+        .survey-description {
+            color: #69778b;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .heading-line {
+            width: 55px;
+            height: 3px;
+            background: #c5a04c;
+            margin: 28px auto 0;
+        }
+
+        /* SURVEY SECTION */
+        .survey-section {
+            margin-top: 65px;
+        }
+
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #7d899b;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .survey-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .survey-card {
+            background: #ffffff;
+            border: 1px solid #e5e9ef;
+            border-radius: 12px;
+            padding: 32px;
+            transition: border-color 0.25s, box-shadow 0.25s;
+        }
+
+        .survey-card:hover {
+            border-color: #c9ad6a;
+            box-shadow: 0 12px 30px rgba(20, 41, 77, 0.06);
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 28px;
+        }
+
+        .card-number {
+            color: #a1aaba;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9px;
+            font-size: 17px;
+        }
+
+        .pre-card .card-icon {
+            background: #edf2fa;
+            color: #294b79;
+        }
+
+        .post-card .card-icon {
+            background: #f8f2e5;
+            color: #a17c2c;
+        }
+
+        .card-type {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            color: #a17c2c;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .survey-card h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #172b4d;
+            margin-bottom: 13px;
+        }
+
+        .survey-card p {
+            color: #69778b;
+            font-size: 13px;
+            line-height: 1.9;
+            min-height: 100px;
+        }
+
+        .card-divider {
+            border: none;
+            border-top: 1px solid #edf0f4;
+            margin: 25px 0 22px;
+        }
+
+        .survey-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 13px 16px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .pre-link {
+            background: #14294d;
+            color: #ffffff;
+        }
+
+        .pre-link:hover {
+            background: #203d6c;
+        }
+
+        .post-link {
+            background: #c5a04c;
+            color: #ffffff;
+        }
+
+        .post-link:hover {
+            background: #aa8433;
+        }
+
+        /* INSTRUCTION */
+        .instruction {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 22px 25px;
+            margin-top: 30px;
+            background: #f0f2f5;
+            border-radius: 9px;
+        }
+
+        .instruction i {
+            color: #a17c2c;
+            font-size: 17px;
+            margin-top: 3px;
+        }
+
+        .instruction p {
+            color: #68768a;
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        .instruction strong {
+            color: #263b5d;
+        }
+
+        /* FOOTER */
+        .survey-footer {
+            background: #ffffff;
+            border-top: 1px solid #e8ebf0;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        .survey-footer p {
+            font-size: 11px;
+            color: #98a2b1;
+            line-height: 1.8;
+        }
+
+        .survey-footer strong {
+            color: #a17c2c;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            .survey-main {
+                padding: 60px 18px 70px;
+            }
+
+            .survey-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .survey-card {
+                padding: 25px;
+            }
+
+            .survey-card p {
+                min-height: auto;
+            }
+
+            .survey-heading h1 {
+                font-size: 32px;
+            }
+
+            .survey-nav-inner {
+                padding: 16px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="survey-nav">
+        <div class="survey-nav-inner">
+
+            <a href="index.html" class="survey-logo">
+                Edu<span>Path</span>
+            </a>
+
+            <a href="index.html" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i>
+                &nbsp; Quay về trang chủ
+            </a>
+
+        </div>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="survey-main">
+
+        <!-- HEADING -->
+        <section class="survey-heading">
+
+            <div class="eyebrow">
+                EDUPATH · RESEARCH SURVEY
+            </div>
+
+            <h1>
+                Khảo sát đánh giá<br>
+                <span>hiệu quả thực nghiệm</span>
+            </h1>
+
+            <p class="survey-description">
+                Nhằm đánh giá hiệu quả của nền tảng EduPath trong việc hỗ trợ
+                tìm hiểu và định hướng nghề nghiệp, chúng tôi mong muốn nhận
+                được sự tham gia và phản hồi của bạn thông qua hai giai đoạn khảo sát.
+            </p>
+
+            <div class="heading-line"></div>
+
+        </section>
+
+
+        <!-- SURVEY CARDS -->
+        <section class="survey-section">
+
+            <div class="section-label">
+                Các biểu mẫu khảo sát
+            </div>
+
+            <div class="survey-grid">
+
+                <!-- PRE TEST -->
+                <article class="survey-card pre-card">
+
+                    <div class="card-top">
+
+                        <div class="card-number">
+                            PHASE 01 / PRE-TEST
+                        </div>
+
+                        <div class="card-icon">
+                            <i class="fa-regular fa-clipboard"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="card-type">
+                        Trước thực nghiệm
+                    </div>
+
+                    <h2>Khảo sát Pre-Test</h2>
+
+                    <p>
+                        Ghi nhận mức độ nhận thức, hiểu biết và khả năng
+                        định hướng nghề nghiệp của học sinh trước khi
+                        tiếp cận và trải nghiệm nền tảng EduPath.
+                    </p>
+
+                    <hr class="card-divider">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdfsYiZXg46XWMdMB9RU9w0cTM7BTfvHHiphrYHctHBOTmzOA/viewform"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="survey-link pre-link">
+
+                        <span>Thực hiện khảo sát</span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </article>
+
+
+                <!-- POST TEST -->
+                <article class="survey-card post-card">
+
+                    <div class="card-top">
+
+                        <div class="card-number">
+                            PHASE 02 / POST-TEST
+                        </div>
+
+                        <div class="card-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="card-type">
+                        Sau thực nghiệm
+                    </div>
+
+                    <h2>Khảo sát Post-Test</h2>
+
+                    <p>
+                        Đánh giá những thay đổi về nhận thức, hiểu biết
+                        và khả năng định hướng nghề nghiệp sau khi học sinh
+                        sử dụng và trải nghiệm nền tảng EduPath.
+                    </p>
+
+                    <hr class="card-divider">
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdQuMzJxffXp0qftttR7YIXUdiAZw6htwU9w5x_-Nbstn1ibQ/viewform"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="survey-link post-link">
+
+                        <span>Thực hiện khảo sát</span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+
+            <!-- INSTRUCTION -->
+            <div class="instruction">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <p>
+                    <strong>Lưu ý:</strong>
+                    Học sinh vui lòng hoàn thành biểu mẫu Pre-Test trước
+                    khi trải nghiệm nền tảng EduPath. Biểu mẫu Post-Test
+                    được thực hiện sau khi quá trình trải nghiệm kết thúc.
+                    Vui lòng sử dụng cùng một mã định danh ở cả hai lần khảo sát
+                    để phục vụ việc đối chiếu kết quả.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="survey-footer">
+
+        <p>
+            © 2026 <strong>EduPath</strong> ·
+            Nền tảng hỗ trợ tìm hiểu và định hướng nghề nghiệp
+        </p>
+
+    </footer>
+
+</body>
+</html>
