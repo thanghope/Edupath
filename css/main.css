@@ -7,7 +7,7 @@
 
 :root {
   /* Primary Colors - Navy & Gold Academic */
-  --primary-navy: #1e3a5f;
+  --primary-navy: #041644fc;
   --primary-navy-dark: #15293f;
   --primary-navy-light: #2d4a6f;
   --accent-gold: #d4a853;
@@ -15,7 +15,7 @@
   --accent-gold-dark: #b8923d;
 
   /* Neutral Colors */
-  --white: #ccd6e0;
+  --white: #e0d8cc;
   --gray-50: #fafafa;
   --gray-100: #f5f5f5;
   --gray-200: #e5e5e5;
@@ -182,7 +182,7 @@ img {
 .btn-primary {
   background: var(--primary-navy);
   color: var(--white);
-  box-shadow: 0 4px 14px rgb(244, 40, 4);
+  box-shadow: 0 4px 14px rgb(4, 84, 244);
 }
 
 .btn-primary:hover {
@@ -219,7 +219,7 @@ img {
 .hero {
   background:
     linear-gradient(135deg, rgba(30, 58, 95, 0.6), rgba(61, 90, 128, 0.4)),
-    url('../an.png') center / cover no-repeat;
+    url('../an2.jpg') center / cover no-repeat;
   color: var(--white);
   padding: 80px 0 100px;
   position: relative;
