@@ -11857,6 +11857,12 @@
               "block": "X26",
               "score": 24.41,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -11894,6 +11900,12 @@
               "block": "X26",
               "score": 24.83,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -11925,6 +11937,12 @@
               "block": "X26",
               "score": 24.19,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -11956,6 +11974,12 @@
               "block": "X26",
               "score": 25.04,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -11981,6 +12005,12 @@
               "block": "H00",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12006,6 +12036,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12031,6 +12073,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12056,6 +12110,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12081,6 +12147,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12100,6 +12178,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12119,6 +12209,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12144,6 +12246,18 @@
               "block": "D15",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12163,6 +12277,18 @@
               "block": "D06",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12176,6 +12302,18 @@
               "block": "D01",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12195,6 +12333,18 @@
               "block": "D04",
               "score": 21,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12220,6 +12370,18 @@
               "block": "D01",
               "score": 23.85,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         },
@@ -12239,6 +12401,18 @@
               "block": "D01",
               "score": 22.99,
               "method": "THPT"
+            },
+            {
+              "year": 2026,
+              "block": "Axx",
+              "score": 18,
+              "method": "Kết hợp"
+            },
+            {
+              "year": 2026,
+              "block": "Cxx",
+              "score": 18,
+              "method": "Kết hợp"
             }
           ]
         }
