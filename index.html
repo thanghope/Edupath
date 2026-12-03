@@ -140,6 +140,121 @@
         </div>
     </section>
 
+<!-- EDUPATH VISIT STATISTICS -->
+<section class="visit-stats-section">
+
+    <div class="container">
+
+        <div class="visit-stats-header">
+
+            <div>
+                <div class="visit-stats-label">
+                    EDUPATH ANALYTICS
+                </div>
+
+                <h2>Thống kê truy cập</h2>
+
+                <p>
+                    Theo dõi hoạt động truy cập và mức độ quan tâm
+                    đến nền tảng EduPath.
+                </p>
+            </div>
+
+            <div class="live-status">
+                <span class="status-dot"></span>
+                LIVE DATA
+            </div>
+
+        </div>
+
+
+        <div class="visit-stats-grid">
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Hôm nay</span>
+                    <i class="fa-regular fa-calendar"></i>
+                </div>
+                <div class="visit-stat-number" id="count-today">--</div>
+                <div class="visit-stat-desc">Lượt truy cập trong ngày</div>
+            </div>
+
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Hôm qua</span>
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="visit-stat-number" id="count-yesterday">--</div>
+                <div class="visit-stat-desc">Lượt truy cập ngày trước</div>
+            </div>
+
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Tháng này</span>
+                    <i class="fa-regular fa-calendar-days"></i>
+                </div>
+                <div class="visit-stat-number" id="count-month">--</div>
+                <div class="visit-stat-desc">Lượt truy cập trong tháng</div>
+            </div>
+
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Tháng trước</span>
+                    <i class="fa-solid fa-calendar-minus"></i>
+                </div>
+                <div class="visit-stat-number" id="count-last-month">--</div>
+                <div class="visit-stat-desc">Lượt truy cập tháng trước</div>
+            </div>
+
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Năm nay</span>
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="visit-stat-number" id="count-year">--</div>
+                <div class="visit-stat-desc">Lượt truy cập trong năm</div>
+            </div>
+
+
+            <div class="visit-stat-card">
+                <div class="visit-stat-info">
+                    <span>Năm trước</span>
+                    <i class="fa-regular fa-calendar-check"></i>
+                </div>
+                <div class="visit-stat-number" id="count-last-year">--</div>
+                <div class="visit-stat-desc">Lượt truy cập năm trước</div>
+            </div>
+
+
+            <div class="visit-stat-card total-stat">
+                <div class="visit-stat-info">
+                    <span>Tổng lượt truy cập</span>
+                    <i class="fa-solid fa-chart-column"></i>
+                </div>
+                <div class="visit-stat-number" id="count-total">--</div>
+                <div class="visit-stat-desc">Tổng số trình duyệt duy nhất</div>
+            </div>
+
+        </div>
+
+        <div class="visit-stats-footer">
+            <span id="counter-status">
+                Đang kết nối dữ liệu...
+            </span>
+
+            <span>
+                EDUPATH © 2026
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
     <!-- Footer -->
     <footer>
         <div class="container">
@@ -180,6 +295,7 @@
 
     <script src="js/app.js"></script>
     <script src="js/chatbot.js"></script>
+    <script src="js/visitor-counter.js"></script>
 </body>
 
 </html>
