@@ -1,6 +1,16 @@
 
 const SUPABASE_URL = process.env.SUPABASE_URL;
 const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
+// Số lượt truy cập mô phỏng cộng thêm để trình diễn
+const DEMO_OFFSET = {
+    today: 0,
+    yesterday: 0,
+    this_month: 500,
+    last_month: 1200,
+    this_year: 5000,
+    last_year: 0,
+    total: 5000
+};
 
 export default async function handler(req, res) {
 
@@ -82,7 +92,13 @@ export default async function handler(req, res) {
                 {}
             );
 
-            return res.status(200).json(stats);
+            const result = {};
+
+for (const key of Object.keys(DEMO_OFFSET)) {
+    result[key] = Number(stats[key] || 0) + DEMO_OFFSET[key];
+}
+
+return res.status(200).json(result);
         }
 
         return res.status(405).json({
