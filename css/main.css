@@ -219,7 +219,7 @@ img {
 .hero {
   background:
     linear-gradient(135deg, rgba(30, 58, 95, 0.6), rgba(61, 90, 128, 0.4)),
-    url('../an2.jpg') center / cover no-repeat;
+    url('../an3.jpg') center / cover no-repeat;
   color: var(--white);
   padding: 80px 0 100px;
   position: relative;
