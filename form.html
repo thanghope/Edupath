@@ -24,6 +24,29 @@
         rel="stylesheet">
 
     <style>
+      .navbar .nav-links .nav-link {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 10px 18px;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    color: var(--gray-700);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+/* Khi di chuột */
+.navbar .nav-links .nav-link:hover {
+    color: var(--primary);
+    background: var(--gray-100);
+}
+
+/* Tab đang được chọn */
+.navbar .nav-links .nav-link.active {
+    color: var(--primary);
+    background: var(--primary-light);
+    font-weight: 700;
+}
         * {
             box-sizing: border-box;
         }
@@ -323,22 +346,79 @@
 </head>
 
 <body>
+       <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container nav-content">
 
-    <!-- NAVIGATION -->
-    <nav class="survey-nav">
-        <div class="survey-nav-inner">
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
 
-            <a href="index.html" class="survey-logo">
+            <div class="logo-text">
                 Edu<span>Path</span>
-            </a>
+            </div>
+        </a>
 
-            <a href="index.html" class="back-link">
-                <i class="fa-solid fa-arrow-left"></i>
-                &nbsp; Quay về trang chủ
-            </a>
+        <!-- MENU -->
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="nav-link">
+                    Trang chủ
+                </a>
+            </li>
 
-        </div>
-    </nav>
+            <li>
+                <a href="lookup.html" class="nav-link">
+                    Điểm chuẩn
+                </a>
+            </li>
+
+            <li>
+                <a href="analysis.html" class="nav-link">
+                    Phân tích
+                </a>
+            </li>
+
+            <li>
+                <a href="personalize.html" class="nav-link">
+                    Cá nhân hóa
+                </a>
+            </li>
+
+            <li>
+                <a href="career.html" class="nav-link">
+                    Hướng nghiệp
+                </a>
+            </li>
+
+            <li>
+                <a href="form.html" class="nav-link active">
+                    Khảo sát
+                </a>
+            </li>
+        </ul>
+
+        <!-- AI BUTTON -->
+        <a href="chat.html" class="btn btn-gold">
+            <i class="fa-solid fa-robot"></i>
+            Hỏi đáp AI
+        </a>
+
+    </div>
+<!-- </nav>
+    <ul class="nav-links">
+    <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+    <li><a href="lookup.html" class="nav-link">Điểm chuẩn</a></li>
+    <li><a href="analysis.html" class="nav-link">Phân tích</a></li>
+    <li><a href="personalize.html" class="nav-link">Cá nhân hóa</a></li>
+    <li><a href="career.html" class="nav-link">Hướng nghiệp</a></li>
+    <li><a href="form.html" class="nav-link active">Khảo sát</a></li>
+                <a href="chat.html" class="btn btn-gold">
+                <i class="fa-solid fa-robot"></i> Hỏi đáp AI
+            </a>
+</ul> -->
 
 
     <!-- MAIN CONTENT -->
