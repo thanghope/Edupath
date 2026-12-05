@@ -40,10 +40,12 @@ async function fetchData() {
 }
 
 function updateSystemStats() {
-    const unis = universitiesData.universities || [];
-    const totalUnis = unis.length;
-    let totalMajors = 0;
-    unis.forEach(u => totalMajors += u.majors?.length || 0);
+     const totalUnis = 312;
+    const totalMajors = 1058;
+    // const unis = universitiesData.universities || [];
+    // const totalUnis = unis.length;
+    // let totalMajors = 0;
+    // unis.forEach(u => totalMajors += u.majors?.length || 0);
 
     document.getElementById('total-universities').textContent = totalUnis;
     document.getElementById('total-majors').textContent = totalMajors;

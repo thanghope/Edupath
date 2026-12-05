@@ -45188,351 +45188,458 @@
         }
       ]
     },
-   {
-      "code": "ARMY-SCI",
-      "name": "Học viện Khoa học Quân sự",
-      "type": "Quân đội",
-      "location": "Hà Nội",
-      "majors": [
+   
+{
+  "code": "ARMY-SCI",
+  "name": "Học viện Khoa học Quân sự",
+  "type": "Quân đội",
+  "location": "Hà Nội",
+  "majors": [
+    {
+      "code": "MoD-1",
+      "name": "Ngôn ngữ Anh",
+      "quota": null,
+      "scores": [
         {
-          "code": "MoD-1",
-          "name": "Quan hệ Quốc tế",
-          "quota": 118,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "C00",
-              "score": 27,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 27,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nam)",
-              "score": 27.35,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nữ)",
-              "score": 30,
-              "method": "THPT"
-            }
-          ]
+          "year": 2023,
+          "block": "D01 (Nam)",
+          "score": 25.57,
+          "method": "THPT"
         },
         {
-          "code": "MoD-2",
-          "name": "Ngôn ngữ Anh",
-          "quota": 146,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D14",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D15",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nam)",
-              "score": 26.38,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nữ)",
-              "score": 28.01,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Hệ dân sự)",
-              "score": 19,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Nam)",
-              "score": 27.49,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Nữ)",
-              "score": 29.76,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Hệ dân sự)",
-              "score": 20.8,
-              "method": "THPT"
-            }
-          ]
+          "year": 2023,
+          "block": "D01 (Nữ)",
+          "score": 27.46,
+          "method": "THPT"
         },
         {
-          "code": "MoD-3",
-          "name": "Ngôn ngữ Trung Quốc",
-          "quota": 89,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 25,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D04",
-              "score": 25,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nam)",
-              "score": 24.68,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D04 (Nam)",
-              "score": 24.68,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nữ)",
-              "score": 28.89,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D04 (Nữ)",
-              "score": 28.89,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Hệ dân sự)",
-              "score": 20.81,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D04 (Hệ dân sự)",
-              "score": 20.81,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Hệ dân sự)",
-              "score": 21.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D04 (Hệ dân sự)",
-              "score": 21.5,
-              "method": "THPT"
-            }
-          ]
+          "year": 2024,
+          "block": "D01 (Nam)",
+          "score": 26.48,
+          "method": "THPT"
         },
         {
-          "code": "MoD-4",
-          "name": "Ngôn ngữ Nhật",
-          "quota": 103,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 25.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D06",
-              "score": 25.5,
-              "method": "THPT"
-            }
-          ]
+          "year": 2024,
+          "block": "D01 (Nữ)",
+          "score": 27.54,
+          "method": "THPT"
         },
         {
-          "code": "MoD-5",
-          "name": "Ngôn ngữ Nga",
-          "quota": 204,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 24,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nam)",
-              "score": 24.19,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D02 (Nam)",
-              "score": 24.19,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Nữ)",
-              "score": 29.17,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D02 (Nữ)",
-              "score": 29.17,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D01 (Hệ dân sự)",
-              "score": 19.38,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "D02 (Hệ dân sự)",
-              "score": 19.38,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Nam)",
-              "score": 26.64,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D02 (Nam)",
-              "score": 26.64,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Nữ)",
-              "score": 27.32,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D02 (Nữ)",
-              "score": 27.32,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D01 (Hệ dân sự)",
-              "score": 17.3,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "D02 (Hệ dân sự)",
-              "score": 17.3,
-              "method": "THPT"
-            }
-          ]
+          "year": 2025,
+          "block": "D01 (Nam)",
+          "score": 26.38,
+          "method": "THPT"
         },
         {
-          "code": "MoD-6",
-          "name": "Ngôn ngữ Pháp",
-          "quota": 114,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 24,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D03",
-              "score": 24,
-              "method": "THPT"
-            }
-          ]
+          "year": 2025,
+          "block": "D01 (Nữ)",
+          "score": 28.01,
+          "method": "THPT"
         },
         {
-          "code": "MoD-7",
-          "name": "Trinh sát kỹ thuật",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2025,
-              "block": "A00 (Nam miền Bắc)",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "A01 (Nam miền Bắc)",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "A00 (Nam miền Nam)",
-              "score": 26.09,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "A01 (Nam miền Nam)",
-              "score": 26.09,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nam miền Bắc)",
-              "score": 27.61,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "A01 (Nam miền Bắc)",
-              "score": 27.61,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nam miền Nam)",
-              "score": 26.03,
-              "method": "THPT"
-            },
-            {
-              "year": 2026,
-              "block": "A01 (Nam miền Nam)",
-              "score": 26.03,
-              "method": "THPT"
-            }
-          ]
+          "year": 2025,
+          "block": "D01 (Hệ dân sự)",
+          "score": 19.00,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Nam)",
+          "score": 27.49,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Nữ)",
+          "score": 29.76,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Hệ dân sự)",
+          "score": 20.80,
+          "method": "THPT"
         }
       ]
     },
+    {
+      "code": "MoD-2",
+      "name": "Ngôn ngữ Nga",
+      "quota": null,
+      "scores": [
+        {
+          "year": 2023,
+          "block": "D01 (Nam)",
+          "score": 23.81,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D02 (Nam)",
+          "score": 23.81,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D01 (Nữ)",
+          "score": 26.38,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D02 (Nữ)",
+          "score": 26.38,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nam)",
+          "score": 25.88,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D02 (Nam)",
+          "score": 25.88,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nữ)",
+          "score": 27.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D02 (Nữ)",
+          "score": 27.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nam)",
+          "score": 24.19,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D02 (Nam)",
+          "score": 24.19,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nữ)",
+          "score": 29.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D02 (Nữ)",
+          "score": 29.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Hệ dân sự)",
+          "score": 19.38,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D02 (Hệ dân sự)",
+          "score": 19.38,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Nam)",
+          "score": 26.64,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D02 (Nam)",
+          "score": 26.64,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Nữ)",
+          "score": 27.32,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D02 (Nữ)",
+          "score": 27.32,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Hệ dân sự)",
+          "score": 17.30,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D02 (Hệ dân sự)",
+          "score": 17.30,
+          "method": "THPT"
+        }
+      ]
+    },
+    {
+      "code": "MoD-3",
+      "name": "Ngôn ngữ Trung Quốc",
+      "quota": null,
+      "scores": [
+        {
+          "year": 2023,
+          "block": "D01 (Nam)",
+          "score": 24.73,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D04 (Nam)",
+          "score": 24.73,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D01 (Nữ)",
+          "score": 27.97,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D04 (Nữ)",
+          "score": 27.97,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nam)",
+          "score": 26.67,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D04 (Nam)",
+          "score": 26.67,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nữ)",
+          "score": 28.22,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D04 (Nữ)",
+          "score": 28.22,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nam)",
+          "score": 24.68,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D04 (Nam)",
+          "score": 24.68,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nữ)",
+          "score": 28.89,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D04 (Nữ)",
+          "score": 28.89,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Hệ dân sự)",
+          "score": 20.81,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D04 (Hệ dân sự)",
+          "score": 20.81,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D01 (Hệ dân sự)",
+          "score": 21.50,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "D04 (Hệ dân sự)",
+          "score": 21.50,
+          "method": "THPT"
+        }
+      ]
+    },
+    {
+      "code": "MoD-4",
+      "name": "Quan hệ quốc tế",
+      "quota": null,
+      "scores": [
+        {
+          "year": 2023,
+          "block": "D01 (Nam)",
+          "score": 26.17,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "D01 (Nữ)",
+          "score": 27.97,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nam)",
+          "score": 25.94,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "D01 (Nữ)",
+          "score": 27.72,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nam)",
+          "score": 27.35,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "D01 (Nữ)",
+          "score": 30.00,
+          "method": "THPT"
+        }
+      ]
+    },
+    {
+      "code": "MoD-5",
+      "name": "Trinh sát kỹ thuật",
+      "quota": null,
+      "scores": [
+        {
+          "year": 2023,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 25.10,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 25.10,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A00 (Nam miền Nam)",
+          "score": 24.25,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A01 (Nam miền Nam)",
+          "score": 24.25,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 25.26,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 25.26,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A00 (Nam miền Nam)",
+          "score": 24.50,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01 (Nam miền Nam)",
+          "score": 24.50,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 26.50,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 26.50,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A00 (Nam miền Nam)",
+          "score": 26.09,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A01 (Nam miền Nam)",
+          "score": 26.09,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 27.61,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 27.61,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A00 (Nam miền Nam)",
+          "score": 26.03,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A01 (Nam miền Nam)",
+          "score": 26.03,
+          "method": "THPT"
+        }
+      ]
+    }
+  ]
+},
 {
   "code": "VWU",
   "name": "Học viện Phụ nữ Việt Nam",
@@ -51696,6 +51803,166 @@
         }
       ]
     },
+
+{
+  "code": "TTH",
+  "name": "Trường Sĩ quan Thông tin",
+  "type": "Quân đội",
+  "location": "Khánh Hòa",
+  "majors": [
+    {
+      "code": "TTH-1",
+      "name": "Chỉ huy, Tham mưu Thông tin",
+      "quota": null,
+      "scores": [
+        {
+          "year": 2023,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 22.80,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 22.80,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A00 (Nam miền Nam)",
+          "score": 22.94,
+          "method": "THPT"
+        },
+        {
+          "year": 2023,
+          "block": "A01 (Nam miền Nam)",
+          "score": 22.94,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 22.80,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 22.80,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A00 (Nam miền Nam)",
+          "score": 23.42,
+          "method": "THPT"
+        },
+        {
+          "year": 2024,
+          "block": "A01 (Nam miền Nam)",
+          "score": 23.42,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 23.84,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 23.84,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "C01 (Nam miền Bắc)",
+          "score": 23.84,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "X06 (Nam miền Bắc)",
+          "score": 23.84,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A00 (Nam miền Nam)",
+          "score": 22.75,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "A01 (Nam miền Nam)",
+          "score": 22.75,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "C01 (Nam miền Nam)",
+          "score": 22.75,
+          "method": "THPT"
+        },
+        {
+          "year": 2025,
+          "block": "X06 (Nam miền Nam)",
+          "score": 22.75,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A00 (Nam miền Bắc)",
+          "score": 24.20,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A01 (Nam miền Bắc)",
+          "score": 24.20,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C01 (Nam miền Bắc)",
+          "score": 24.20,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "X06 (Nam miền Bắc)",
+          "score": 24.20,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A00 (Nam miền Nam)",
+          "score": 23.72,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "A01 (Nam miền Nam)",
+          "score": 23.72,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "C01 (Nam miền Nam)",
+          "score": 23.72,
+          "method": "THPT"
+        },
+        {
+          "year": 2026,
+          "block": "X06 (Nam miền Nam)",
+          "score": 23.72,
+          "method": "THPT"
+        }
+      ]
+    }
+  ]
+},
     {
       "code": "ARMY-ENG",
       "name": "Học viện Kỹ thuật Quân sự",
@@ -62074,7 +62341,7 @@
     {
       "code": "CD-KTTT",
       "name": "Cao đẳng Kỹ thuật Thông tin (Quân đội)",
-      "type": "Quân đội (Cao đẳng)",
+      "type": "Quân đội",
       "location": "Khánh Hòa",
       "majors": [
         {
