@@ -20867,1438 +20867,1438 @@
       }
     ]
   },
-  {
-    "code": "DQN",
-    "name": "Trường Đại học Quy Nhơn",
-    "type": "Công lập",
-    "location": "Bình Định",
-    "majors": [
-      {
-        "code": "DQN-1",
-        "officialCode": "7140114",
-        "name": "Quản lý giáo dục",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 15.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 15.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 22.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 22.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 25.1,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 25.1,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 22.6,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 22.6,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-2",
-        "officialCode": "7140201",
-        "name": "Giáo dục Mầm non",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "M00",
-            "score": 20.25,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "M01",
-            "score": 20.25,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "M00",
-            "score": 23.1,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "M01",
-            "score": 23.1,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "M00",
-            "score": 21.75,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "M01",
-            "score": 21.75,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "M00",
-            "score": 22.3,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "M01",
-            "score": 22.3,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          }
-        ],
-        "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu."
-      },
-      {
-        "code": "DQN-3",
-        "officialCode": "7140202",
-        "name": "Giáo dục Tiểu học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 24.45,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 24.45,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 24.45,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 26.95,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 26.95,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 26.95,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 26.9,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.9,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 26.9,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 20.55,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 20.55,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 20.55,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-4",
-        "officialCode": "7140205",
-        "name": "Giáo dục Chính trị",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 24.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "C19",
-            "score": 24.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 24.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C19",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C19",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 26.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 23.48,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C19",
-            "score": 23.48,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 23.48,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-5",
-        "officialCode": "7140206",
-        "name": "Giáo dục Thể chất",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "T00",
-            "score": 22.25,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "T01",
-            "score": 22.25,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "T00",
-            "score": 26.5,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "T01",
-            "score": 26.5,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "T00",
-            "score": 19.8,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "T01",
-            "score": 19.8,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "T00",
-            "score": 21.8,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "T01",
-            "score": 21.8,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          }
-        ],
-        "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu."
-      },
-      {
-        "code": "DQN-6",
-        "officialCode": "7140209",
-        "name": "Sư phạm Toán học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 25.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "A01",
-            "score": 25.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 26.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A01",
-            "score": 26.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 25.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A01",
-            "score": 25.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 25.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A01",
-            "score": 25.5,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-7",
-        "officialCode": "7140210",
-        "name": "Sư phạm Tin học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 19.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "A01",
-            "score": 19.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 19.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 22.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A01",
-            "score": 22.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 22.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 20.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A01",
-            "score": 20.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 20.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 22.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A01",
-            "score": 22.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 22.75,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-8",
-        "officialCode": "7140211",
-        "name": "Sư phạm Vật lý",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "A01",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A01",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 24.4,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A01",
-            "score": 24.4,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 25.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A01",
-            "score": 25.3,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-9",
-        "officialCode": "7140212",
-        "name": "Sư phạm Hóa học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 25.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "B00",
-            "score": 25.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D07",
-            "score": 25.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 25.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "B00",
-            "score": 25.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D07",
-            "score": 25.5,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-10",
-        "officialCode": "7140213",
-        "name": "Sư phạm Sinh học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "B00",
-            "score": 20.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "B08",
-            "score": 20.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "B00",
-            "score": 23.9,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "B08",
-            "score": 23.9,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "B00",
-            "score": 21.2,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "B08",
-            "score": 21.2,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "B00",
-            "score": 23.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "B08",
-            "score": 23.3,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-11",
-        "officialCode": "7140217",
-        "name": "Sư phạm Ngữ văn",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 25.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 25.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 27.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 27.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 26.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 25.15,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 25.15,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-12",
-        "officialCode": "7140218",
-        "name": "Sư phạm Lịch sử",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D14",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 27.45,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D14",
-            "score": 27.45,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 27.21,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D14",
-            "score": 27.21,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 25.35,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D14",
-            "score": 25.35,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-13",
-        "officialCode": "7140219",
-        "name": "Sư phạm Địa lý",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D15",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 27.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D15",
-            "score": 27.3,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.74,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D15",
-            "score": 26.74,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 24.6,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D15",
-            "score": 24.6,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-14",
-        "officialCode": "7140231",
-        "name": "Sư phạm Tiếng Anh",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 24.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 25.92,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 23.59,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 25.1,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-15",
-        "officialCode": "7140247",
-        "name": "Sư phạm Khoa học tự nhiên",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 19.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "B00",
-            "score": 19.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 25.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "B00",
-            "score": 25.65,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 22.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "B00",
-            "score": 22.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 24.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "B00",
-            "score": 24.5,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DQN-16",
-        "officialCode": "7140249",
-        "name": "Sư phạm Lịch sử - Địa lý",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 24.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 27.15,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.4,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 24.8,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      }
-    ]
-  },
-  {
-    "code": "DPY",
-    "name": "Trường Đại học Phú Yên",
-    "type": "Công lập",
-    "location": "Phú Yên",
-    "majors": [
-      {
-        "code": "DPY-1",
-        "officialCode": "7140201",
-        "name": "Giáo dục Mầm non",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "M00",
-            "score": 20.5,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "M01",
-            "score": 20.5,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "M00",
-            "score": 24.4,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "M01",
-            "score": 24.4,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "M00",
-            "score": 24.0,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "M01",
-            "score": 24.0,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "M00",
-            "score": 22.88,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "M01",
-            "score": 22.88,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          }
-        ],
-        "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu (M01/M03/M09)."
-      },
-      {
-        "code": "DPY-2",
-        "officialCode": "7140202",
-        "name": "Giáo dục Tiểu học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 23.5,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 25.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 26.03,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.03,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 26.03,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 21.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 21.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 21.25,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DPY-3",
-        "officialCode": "7140209",
-        "name": "Sư phạm Toán học",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "A00",
-            "score": 24.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "A01",
-            "score": 24.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 25.7,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "A01",
-            "score": 25.7,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 23.96,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A01",
-            "score": 23.96,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 24.49,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A01",
-            "score": 24.49,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DPY-4",
-        "officialCode": "7140217",
-        "name": "Sư phạm Ngữ văn",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "C00",
-            "score": 23.2,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2023,
-            "block": "D01",
-            "score": 23.2,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "C00",
-            "score": 25.73,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "D01",
-            "score": 25.73,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "C00",
-            "score": 26.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 26.25,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "C00",
-            "score": 23.85,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 23.85,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DPY-5",
-        "officialCode": null,
-        "name": "Sư phạm Tiếng Anh",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2025,
-            "block": "D01",
-            "score": 22.75,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "D01",
-            "score": 24.4,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      },
-      {
-        "code": "DPY-6",
-        "officialCode": "7140247",
-        "name": "Sư phạm Khoa học tự nhiên",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2024,
-            "block": "A00",
-            "score": 24.02,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "B00",
-            "score": 24.02,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "A00",
-            "score": 23.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "B00",
-            "score": 23.0,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "A00",
-            "score": 23.33,
-            "method": "THPT",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "B00",
-            "score": 23.33,
-            "method": "THPT",
-            "blockEstimated": true
-          }
-        ],
-        "note": null
-      }
-    ]
-  },
+    {
+      "code": "DQN",
+      "name": "Trường Đại học Quy Nhơn",
+      "type": "Công lập",
+      "location": "Bình Định",
+      "majors": [
+        {
+          "code": "DQN-1",
+          "officialCode": "7140114",
+          "name": "Quản lý giáo dục",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 15.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 15.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 22.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 22.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 25.1,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 25.1,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 22.6,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.6,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-2",
+          "officialCode": "7140201",
+          "name": "Giáo dục Mầm non",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "M00",
+              "score": 20.25,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "M01",
+              "score": 20.25,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "M00",
+              "score": 23.1,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "M01",
+              "score": 23.1,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "M00",
+              "score": 21.75,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "M01",
+              "score": 21.75,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "M00",
+              "score": 22.3,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "M01",
+              "score": 22.3,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            }
+          ],
+          "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu."
+        },
+        {
+          "code": "DQN-3",
+          "officialCode": "7140202",
+          "name": "Giáo dục Tiểu học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 24.45,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 24.45,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 24.45,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 26.95,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 26.95,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 26.95,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.9,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.9,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.9,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 20.55,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 20.55,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 20.55,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-4",
+          "officialCode": "7140205",
+          "name": "Giáo dục Chính trị",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 24.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "C19",
+              "score": 24.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 24.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C19",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C19",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 23.48,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C19",
+              "score": 23.48,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.48,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-5",
+          "officialCode": "7140206",
+          "name": "Giáo dục Thể chất",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "T00",
+              "score": 22.25,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "T01",
+              "score": 22.25,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "T00",
+              "score": 26.5,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "T01",
+              "score": 26.5,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "T00",
+              "score": 19.8,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "T01",
+              "score": 19.8,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "T00",
+              "score": 21.8,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "T01",
+              "score": 21.8,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            }
+          ],
+          "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu."
+        },
+        {
+          "code": "DQN-6",
+          "officialCode": "7140209",
+          "name": "Sư phạm Toán học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 25.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 25.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 26.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A01",
+              "score": 26.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 25.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.5,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-7",
+          "officialCode": "7140210",
+          "name": "Sư phạm Tin học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 19.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 19.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 19.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 22.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A01",
+              "score": 22.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 22.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 20.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 20.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 20.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 22.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 22.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-8",
+          "officialCode": "7140211",
+          "name": "Sư phạm Vật lý",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A01",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 24.4,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 24.4,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 25.3,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-9",
+          "officialCode": "7140212",
+          "name": "Sư phạm Hóa học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 25.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 25.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 25.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 25.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 25.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 25.5,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-10",
+          "officialCode": "7140213",
+          "name": "Sư phạm Sinh học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "B00",
+              "score": 20.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "B08",
+              "score": 20.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "B00",
+              "score": 23.9,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "B08",
+              "score": 23.9,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 21.2,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "B08",
+              "score": 21.2,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 23.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "B08",
+              "score": 23.3,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-11",
+          "officialCode": "7140217",
+          "name": "Sư phạm Ngữ văn",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 25.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 25.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 27.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 27.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 25.15,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.15,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-12",
+          "officialCode": "7140218",
+          "name": "Sư phạm Lịch sử",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D14",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 27.45,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D14",
+              "score": 27.45,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 27.21,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D14",
+              "score": 27.21,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 25.35,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D14",
+              "score": 25.35,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-13",
+          "officialCode": "7140219",
+          "name": "Sư phạm Địa lý",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D15",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 27.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D15",
+              "score": 27.3,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.74,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D15",
+              "score": 26.74,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 24.6,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D15",
+              "score": 24.6,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-14",
+          "officialCode": "7140231",
+          "name": "Sư phạm Tiếng Anh",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 24.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 25.92,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 23.59,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 25.1,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-15",
+          "officialCode": "7140247",
+          "name": "Sư phạm Khoa học tự nhiên",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 19.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "B00",
+              "score": 19.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 25.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "B00",
+              "score": 25.65,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 22.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 22.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 24.5,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DQN-16",
+          "officialCode": "7140249",
+          "name": "Sư phạm Lịch sử - Địa lý",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 24.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 27.15,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.4,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 24.8,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "DPY",
+      "name": "Trường Đại học Phú Yên",
+      "type": "Công lập",
+      "location": "Phú Yên",
+      "majors": [
+        {
+          "code": "DPY-1",
+          "officialCode": "7140201",
+          "name": "Giáo dục Mầm non",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "M00",
+              "score": 20.5,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "M01",
+              "score": 20.5,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "M00",
+              "score": 24.4,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "M01",
+              "score": 24.4,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "M00",
+              "score": 24.0,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "M01",
+              "score": 24.0,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "M00",
+              "score": 22.88,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "M01",
+              "score": 22.88,
+              "method": "THPT + Năng khiếu",
+              "blockEstimated": true
+            }
+          ],
+          "note": "Kết hợp điểm thi THPT và điểm thi năng khiếu (M01/M03/M09)."
+        },
+        {
+          "code": "DPY-2",
+          "officialCode": "7140202",
+          "name": "Giáo dục Tiểu học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 23.5,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 25.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 26.03,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.03,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.03,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 21.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 21.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 21.25,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DPY-3",
+          "officialCode": "7140209",
+          "name": "Sư phạm Toán học",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "A00",
+              "score": 24.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 24.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 25.7,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "A01",
+              "score": 25.7,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 23.96,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 23.96,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 24.49,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 24.49,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DPY-4",
+          "officialCode": "7140217",
+          "name": "Sư phạm Ngữ văn",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2023,
+              "block": "C00",
+              "score": 23.2,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 23.2,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "C00",
+              "score": 25.73,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "D01",
+              "score": 25.73,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "C00",
+              "score": 26.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 26.25,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "C00",
+              "score": 23.85,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 23.85,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DPY-5",
+          "officialCode": null,
+          "name": "Sư phạm Tiếng Anh",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 22.75,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 24.4,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        },
+        {
+          "code": "DPY-6",
+          "officialCode": "7140247",
+          "name": "Sư phạm Khoa học tự nhiên",
+          "quota": null,
+          "scores": [
+            {
+              "year": 2024,
+              "block": "A00",
+              "score": 24.02,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2024,
+              "block": "B00",
+              "score": 24.02,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 23.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 23.0,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 23.33,
+              "method": "THPT",
+              "blockEstimated": true
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 23.33,
+              "method": "THPT",
+              "blockEstimated": true
+            }
+          ],
+          "note": null
+        }
+      ]
+    },
   {
     "code": "UKH",
     "name": "Trường Đại học Khánh Hòa",
