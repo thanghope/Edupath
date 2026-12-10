@@ -302,6 +302,8 @@
         .stats-section { margin-top: 75px; }
         .stats-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
         .stats-head .section-label { margin-bottom: 0; }
+        .stats-head { flex-wrap: wrap; gap: 12px; }
+        .stats-actions { display: flex; flex-wrap: wrap; gap: 8px; }
         .stats-refresh { background: #fff; border: 1px solid #e5e9ef; color: #52627a; font: 600 12px 'Be Vietnam Pro', sans-serif; padding: 8px 14px; border-radius: 7px; cursor: pointer; transition: .2s; }
         .stats-refresh:hover { border-color: #c9ad6a; color: #a17c2c; }
         .stats-state { background: #fff; border: 1px dashed #d7dce4; border-radius: 12px; padding: 40px 20px; text-align: center; color: #69778b; font-size: 13px; }
@@ -570,9 +572,20 @@
         <section class="stats-section" id="stats">
             <div class="stats-head">
                 <div class="section-label">Thống kê kết quả thực nghiệm</div>
-                <button type="button" class="stats-refresh" id="statsRefresh">
-                    <i class="fa-solid fa-rotate"></i> Làm mới
-                </button>
+                <div class="stats-actions">
+                    <button type="button" class="stats-refresh" id="dlStats">
+                        <i class="fa-solid fa-file-csv"></i> Tải thống kê (CSV)
+                    </button>
+                    <button type="button" class="stats-refresh" id="dlRawPre">
+                        <i class="fa-solid fa-lock"></i> Dữ liệu Pre (admin)
+                    </button>
+                    <button type="button" class="stats-refresh" id="dlRawPost">
+                        <i class="fa-solid fa-lock"></i> Dữ liệu Post (admin)
+                    </button>
+                    <button type="button" class="stats-refresh" id="statsRefresh">
+                        <i class="fa-solid fa-rotate"></i> Làm mới
+                    </button>
+                </div>
             </div>
 
             <div class="stats-state" id="statsState">Đang tải dữ liệu…</div>
@@ -644,7 +657,50 @@
             return line;
         }
 
+        let lastData = null;
+
+        function saveBlob(text, name) {
+            const blob = new Blob(['\ufeff' + text], { type: 'text/csv;charset=utf-8' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = name;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        }
+
+        const csvCell = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+
+        function downloadStats() {
+            if (!lastData) { alert('Chưa có dữ liệu thống kê để tải.'); return; }
+            const rows = [['Tiêu chí', 'Pre-Test', 'Post-Test', 'Chênh lệch', 'Số cặp ghép', 'Chênh lệch (theo cặp)']];
+            lastData.items.forEach((it) => rows.push([it.label, it.pre, it.post, it.delta, it.pairedN, it.pairedDelta]));
+            const o = lastData.overall;
+            rows.push([]);
+            rows.push(['TỔNG HỢP', o.pre, o.post, o.delta]);
+            rows.push(['Phản hồi Pre / Post / Ghép cặp', lastData.counts.pre, lastData.counts.post, lastData.counts.matched]);
+            saveBlob(rows.map((r) => r.map(csvCell).join(',')).join('\r\n'), 'thong-ke-edupath.csv');
+        }
+
+        async function downloadRaw(type) {
+            const token = window.prompt('Nhập mật khẩu quản trị (ADMIN_TOKEN):');
+            if (!token) return;
+            try {
+                const res = await fetch('/api/export?type=' + type, { headers: { 'x-admin-token': token } });
+                if (!res.ok) {
+                    let msg = 'Lỗi ' + res.status;
+                    try { const j = await res.json(); msg = j.hint || j.error || msg; } catch (_) {}
+                    throw new Error(msg);
+                }
+                saveBlob(await res.text(), type + '-test-edupath.csv');
+            } catch (e) {
+                alert('Không tải được: ' + e.message);
+            }
+        }
+
         function render(d) {
+            lastData = d;
             const o = d.overall;
             $('kPre').textContent = d.counts.pre;
             $('kPost').textContent = d.counts.post;
@@ -705,6 +761,9 @@
         }
 
         $('statsRefresh').addEventListener('click', load);
+        $('dlStats').addEventListener('click', downloadStats);
+        $('dlRawPre').addEventListener('click', () => downloadRaw('pre'));
+        $('dlRawPost').addEventListener('click', () => downloadRaw('post'));
         load();
     })();
     </script>
