@@ -63,37 +63,74 @@ async function readSheet(sheets, spreadsheetId, tab) {
   };
 }
 
-function findIdCol(headers) {
-  const forced = process.env.ID_COLUMN ? key(process.env.ID_COLUMN) : null;
-  return headers.findIndex((h) => {
-    const k = key(h);
-    return forced ? k.includes(forced) : /(dinh danh|ma hoc sinh|ma so|mssv|\bid\b)/.test(k);
-  });
+// Mã câu hỏi dạng "1.1", "2.3"... nằm trong tiêu đề, ví dụ "... [1.1. Tôi hiểu rõ ...]"
+function itemCode(h) {
+  const m = String(h).match(/\[\s*(\d+\.\d+)\s*[.)]/) || String(h).match(/(?:^|\s)(\d+\.\d+)\s*[.)]\s/);
+  return m ? m[1] : null;
+}
+function itemText(h) {
+  const m = String(h).match(/\[\s*\d+\.\d+\s*[.)]?\s*(.*)\]\s*$/);
+  return (m ? m[1] : String(h)).trim();
+}
+function itemGroup(h) {
+  const i = String(h).indexOf('[');
+  return (i > 0 ? String(h).slice(0, i) : '').trim();
 }
 
-function parseSheet(sheet) {
-  const idIdx = findIdCol(sheet.headers);
+const ID_PATTERNS = [
+  /(ma dinh danh|dinh danh)/,
+  /(ma hoc sinh|ma hs|ma so|mssv|ma khao sat|ma ca nhan|ma cua ban|so bao danh|sbd)/,
+  /(^| )(ma|id)( |$)/,
+  /(email|dia chi email|so dien thoai|sdt)/,
+  /(ho va ten|ho ten|ten cua ban|ten ban|biet danh|nickname)/,
+];
+
+function findIdCol(headers, scaleIdx) {
+  const forced = process.env.ID_COLUMN ? key(process.env.ID_COLUMN) : null;
+  const cand = headers.map((h, i) => ({ i, k: key(h) })).filter((c) => !scaleIdx.has(c.i) && c.k);
+  if (forced) {
+    const f = cand.find((c) => c.k.includes(forced));
+    return f ? f.i : -1;
+  }
+  for (const re of ID_PATTERNS) {
+    const f = cand.find((c) => !/(dau thoi gian|timestamp)/.test(c.k) && re.test(c.k));
+    if (f) return f.i;
+  }
+  return -1;
+}
+
+function parseSheet(sheet, reverseSet) {
   const excluded = (process.env.STATS_EXCLUDE || '').split(',').map(key).filter(Boolean);
   const cols = {};
+  const scaleIdx = new Set();
+
   sheet.headers.forEach((h, i) => {
-    if (i === idIdx) return;
     const k = key(h);
-    if (!k || /timestamp|dau thoi gian/.test(k) || excluded.some((x) => k.includes(x))) return;
-    const vals = sheet.rows.map((row) => toNum(row[i]));
+    if (!k || /(dau thoi gian|timestamp)/.test(k) || excluded.some((x) => k.includes(x))) return;
+    const raw = sheet.rows.map((row) => toNum(row[i]));
     const nonEmpty = sheet.rows.filter((row) => String(row[i] ?? '').trim() !== '').length;
-    const nums = vals.filter((x) => x !== null);
+    const nums = raw.filter((x) => x !== null);
     if (!nonEmpty || nums.length / nonEmpty < 0.8) return;
     if (Math.min(...nums) < 0 || Math.max(...nums) > 10) return;
-    cols[k] = { label: h, vals };
+
+    const code = itemCode(h);
+    const id = code || k;
+    const top = Math.max(...nums) <= 5 ? 5 : 10;
+    const vals = code && reverseSet.has(code) ? raw.map((x) => (x === null ? null : top + 1 - x)) : raw;
+    scaleIdx.add(i);
+    cols[id] = { code, label: itemText(h), group: itemGroup(h), vals };
   });
+
+  const idIdx = findIdCol(sheet.headers, scaleIdx);
   const byId = new Map();
   if (idIdx >= 0) {
     sheet.rows.forEach((row, ri) => {
-      const id = String(row[idIdx] ?? '').trim().toUpperCase().replace(/\s+/g, '');
+      const id = key(row[idIdx]).replace(/\s+/g, '');
       if (id) byId.set(id, ri); // trùng mã thì lấy lần nộp cuối
     });
   }
-  return { cols, byId, n: sheet.rows.length, idCol: idIdx >= 0 ? sheet.headers[idIdx] : null };
+  const otherHeaders = sheet.headers.filter((_, i) => !scaleIdx.has(i));
+  return { cols, byId, n: sheet.rows.length, idCol: idIdx >= 0 ? sheet.headers[idIdx] : null, otherHeaders };
 }
 
 module.exports = async (req, res) => {
@@ -102,15 +139,18 @@ module.exports = async (req, res) => {
     const postId = process.env.POSTTEST_SHEET_ID;
     if (!preId || !postId) return res.status(500).json({ error: 'Thiếu PRETEST_SHEET_ID hoặc POSTTEST_SHEET_ID' });
 
+    // REVERSE_PRE=2.1,2.2,2.3 : đảo điểm các câu Pre mang nghĩa tiêu cực (lo âu...) để cùng chiều với Post
+    const reverseSet = new Set((process.env.REVERSE_PRE || '').split(',').map((s) => s.trim()).filter(Boolean));
+
     const sheets = google.sheets({ version: 'v4', auth: getAuth() });
     const [preRaw, postRaw] = await Promise.all([
       readSheet(sheets, preId, process.env.PRETEST_TAB),
       readSheet(sheets, postId, process.env.POSTTEST_TAB),
     ]);
-    const pre = parseSheet(preRaw);
-    const post = parseSheet(postRaw);
+    const pre = parseSheet(preRaw, reverseSet);
+    const post = parseSheet(postRaw, new Set());
 
-    const shared = Object.keys(pre.cols).filter((k) => post.cols[k]);
+    const shared = Object.keys(pre.cols).filter((k) => post.cols[k]).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
     const matched = [...pre.byId.keys()].filter((id) => post.byId.has(id));
 
     const items = shared.map((k) => {
@@ -123,14 +163,17 @@ module.exports = async (req, res) => {
         if (x !== null && y !== null) diffs.push(y - x);
       });
       return {
+        code: a.code,
         label: a.label,
+        labelPost: b.label,
+        group: a.group,
+        reversed: !!(a.code && reverseSet.has(a.code)),
         pre: r(mean(pa)), post: r(mean(pb)),
         delta: r(mean(pb) - mean(pa)),
         pairedN: diffs.length, pairedDelta: r(mean(diffs)),
       };
     });
 
-    // Cấp độ học sinh (chỉ những học sinh có mã khớp ở cả hai biểu mẫu)
     const stud = [];
     matched.forEach((id) => {
       const p = [], q = [];
@@ -150,9 +193,10 @@ module.exports = async (req, res) => {
       updatedAt: new Date().toISOString(),
       counts: { pre: pre.n, post: post.n, matched: matched.length },
       scaleMax: maxVal <= 5 ? 5 : 10,
+      idFound: !!(pre.idCol && post.idCol),
       overall: {
         pre: r(preAvg), post: r(postAvg),
-        delta: r(postAvg - preAvg),
+        delta: preAvg == null ? null : r(postAvg - preAvg),
         pct: preAvg ? r(((postAvg - preAvg) / preAvg) * 100, 1) : null,
         n: stud.length,
         improved: stud.filter((x) => x > 0).length,
@@ -166,8 +210,9 @@ module.exports = async (req, res) => {
     if (req.query.debug) {
       out.meta = {
         idColPre: pre.idCol, idColPost: post.idCol,
-        preOnly: Object.values(pre.cols).filter((c) => !post.cols[key(c.label)]).map((c) => c.label),
-        postOnly: Object.values(post.cols).filter((c) => !pre.cols[key(c.label)]).map((c) => c.label),
+        headersNotScalePre: pre.otherHeaders,
+        headersNotScalePost: post.otherHeaders,
+        reversePre: [...reverseSet],
       };
     }
 

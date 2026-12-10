@@ -325,6 +325,7 @@
         .item-row:first-child { border-top: none; }
         .item-top { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-bottom: 10px; }
         .item-label { font-size: 13px; font-weight: 600; color: #263b5d; line-height: 1.6; }
+        .item-sub { font-size: 12px; color: #7d899b; line-height: 1.6; margin: -4px 0 8px; }
         .item-delta { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; white-space: nowrap; background: #eef1f5; color: #52627a; }
         .item-delta.up { background: #e6f5ec; color: #1f8a4c; }
         .item-delta.down { background: #fdeceb; color: #c0392b; }
@@ -733,12 +734,19 @@
                 top.className = 'item-top';
                 const label = document.createElement('div');
                 label.className = 'item-label';
-                label.textContent = it.label;
+                label.textContent = (it.code ? it.code + '. ' : '') + it.label;
                 const badge = document.createElement('div');
                 badge.className = 'item-delta' + (it.delta > 0 ? ' up' : it.delta < 0 ? ' down' : '');
                 badge.textContent = it.delta == null ? '–' : sign(it.delta);
                 top.append(label, badge);
-                row.append(top, bar('pre', it.pre, d.scaleMax), bar('post', it.post, d.scaleMax));
+                row.append(top);
+                if (it.labelPost) {
+                    const sub = document.createElement('div');
+                    sub.className = 'item-sub';
+                    sub.textContent = 'Post-Test: ' + it.labelPost;
+                    row.append(sub);
+                }
+                row.append(bar('pre', it.pre, d.scaleMax), bar('post', it.post, d.scaleMax));
                 list.appendChild(row);
             });
 
