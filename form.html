@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 
@@ -24,29 +23,30 @@
         rel="stylesheet">
 
     <style>
-      .navbar .nav-links .nav-link {
-    display: inline-block;
-    white-space: nowrap;
-    padding: 10px 18px;
-    border-radius: var(--radius-md);
-    font-weight: 500;
-    color: var(--gray-700);
-    text-decoration: none;
-    transition: all 0.2s;
-}
+        .navbar .nav-links .nav-link {
+            display: inline-block;
+            white-space: nowrap;
+            padding: 10px 18px;
+            border-radius: var(--radius-md);
+            font-weight: 500;
+            color: var(--gray-700);
+            text-decoration: none;
+            transition: all 0.2s;
+        }
 
-/* Khi di chuột */
-.navbar .nav-links .nav-link:hover {
-    color: var(--primary);
-    background: var(--gray-100);
-}
+        /* Khi di chuột */
+        .navbar .nav-links .nav-link:hover {
+            color: var(--primary);
+            background: var(--gray-100);
+        }
 
-/* Tab đang được chọn */
-.navbar .nav-links .nav-link.active {
-    color: var(--primary);
-    background: var(--primary-light);
-    font-weight: 700;
-}
+        /* Tab đang được chọn */
+        .navbar .nav-links .nav-link.active {
+            color: var(--primary);
+            background: var(--primary-light);
+            font-weight: 700;
+        }
+
         * {
             box-sizing: border-box;
         }
@@ -298,6 +298,41 @@
             color: #263b5d;
         }
 
+        /* THỐNG KÊ */
+        .stats-section { margin-top: 75px; }
+        .stats-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .stats-head .section-label { margin-bottom: 0; }
+        .stats-refresh { background: #fff; border: 1px solid #e5e9ef; color: #52627a; font: 600 12px 'Be Vietnam Pro', sans-serif; padding: 8px 14px; border-radius: 7px; cursor: pointer; transition: .2s; }
+        .stats-refresh:hover { border-color: #c9ad6a; color: #a17c2c; }
+        .stats-state { background: #fff; border: 1px dashed #d7dce4; border-radius: 12px; padding: 40px 20px; text-align: center; color: #69778b; font-size: 13px; }
+        .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .kpi-card { background: #fff; border: 1px solid #e5e9ef; border-radius: 12px; padding: 22px 24px; }
+        .kpi-label { font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #7d899b; margin-bottom: 10px; }
+        .kpi-value { font-size: 28px; font-weight: 800; color: #14294d; line-height: 1.2; }
+        .kpi-sub { font-size: 12px; color: #98a2b1; margin-top: 6px; }
+        .kpi-card.accent { border-color: #c9ad6a; background: #fffdf6; }
+        .kpi-card.accent .kpi-value { color: #a17c2c; }
+        .kpi-up { color: #1f8a4c !important; }
+        .kpi-down { color: #c0392b !important; }
+        .stats-panel { background: #fff; border: 1px solid #e5e9ef; border-radius: 12px; padding: 30px; margin-top: 24px; }
+        .panel-title { font-size: 16px; font-weight: 700; color: #172b4d; margin-bottom: 6px; }
+        .effect-note { font-size: 12px; color: #69778b; line-height: 1.8; margin-bottom: 18px; }
+        .legend { display: flex; gap: 20px; font-size: 12px; color: #69778b; margin-bottom: 22px; }
+        .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+        .item-row { padding: 16px 0; border-top: 1px solid #edf0f4; }
+        .item-row:first-child { border-top: none; }
+        .item-top { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-bottom: 10px; }
+        .item-label { font-size: 13px; font-weight: 600; color: #263b5d; line-height: 1.6; }
+        .item-delta { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; white-space: nowrap; background: #eef1f5; color: #52627a; }
+        .item-delta.up { background: #e6f5ec; color: #1f8a4c; }
+        .item-delta.down { background: #fdeceb; color: #c0392b; }
+        .bar-line { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+        .bar-track { flex: 1; height: 9px; background: #eef1f5; border-radius: 5px; overflow: hidden; }
+        .bar-fill { height: 100%; border-radius: 5px; transition: width .6s ease; }
+        .bar-fill.pre { background: #294b79; }
+        .bar-fill.post { background: #c5a04c; }
+        .bar-num { width: 38px; text-align: right; font-size: 12px; font-weight: 700; color: #52627a; }
+
         /* FOOTER */
         .survey-footer {
             background: #ffffff;
@@ -341,84 +376,52 @@
             .survey-nav-inner {
                 padding: 16px 20px;
             }
+
+            .kpi-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stats-panel {
+                padding: 22px;
+            }
         }
     </style>
 </head>
 
 <body>
-       <!-- NAVBAR -->
-<nav class="navbar">
-    <div class="container nav-content">
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-content">
 
-        <!-- LOGO -->
-        <a href="index.html" class="logo">
-            <div class="logo-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
 
-            <div class="logo-text">
-                Edu<span>Path</span>
-            </div>
-        </a>
-
-        <!-- MENU -->
-        <ul class="nav-links">
-            <li>
-                <a href="index.html" class="nav-link">
-                    Trang chủ
-                </a>
-            </li>
-
-            <li>
-                <a href="lookup.html" class="nav-link">
-                    Điểm chuẩn
-                </a>
-            </li>
-
-            <li>
-                <a href="analysis.html" class="nav-link">
-                    Phân tích
-                </a>
-            </li>
-
-            <li>
-                <a href="personalize.html" class="nav-link">
-                    Cá nhân hóa
-                </a>
-            </li>
-
-            <li>
-                <a href="career.html" class="nav-link">
-                    Hướng nghiệp
-                </a>
-            </li>
-
-            <li>
-                <a href="form.html" class="nav-link active">
-                    Khảo sát
-                </a>
-            </li>
-        </ul>
-
-        <!-- AI BUTTON -->
-        <a href="chat.html" class="btn btn-gold">
-            <i class="fa-solid fa-robot"></i>
-            Hỏi đáp AI
-        </a>
-
-    </div>
-<!-- </nav>
-    <ul class="nav-links">
-    <li><a href="index.html" class="nav-link">Trang chủ</a></li>
-    <li><a href="lookup.html" class="nav-link">Điểm chuẩn</a></li>
-    <li><a href="analysis.html" class="nav-link">Phân tích</a></li>
-    <li><a href="personalize.html" class="nav-link">Cá nhân hóa</a></li>
-    <li><a href="career.html" class="nav-link">Hướng nghiệp</a></li>
-    <li><a href="form.html" class="nav-link active">Khảo sát</a></li>
-                <a href="chat.html" class="btn btn-gold">
-                <i class="fa-solid fa-robot"></i> Hỏi đáp AI
+                <div class="logo-text">
+                    Edu<span>Path</span>
+                </div>
             </a>
-</ul> -->
+
+            <!-- MENU -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                <li><a href="lookup.html" class="nav-link">Điểm chuẩn</a></li>
+                <li><a href="analysis.html" class="nav-link">Phân tích</a></li>
+                <li><a href="personalize.html" class="nav-link">Cá nhân hóa</a></li>
+                <li><a href="career.html" class="nav-link">Hướng nghiệp</a></li>
+                <li><a href="form.html" class="nav-link active">Khảo sát</a></li>
+            </ul>
+
+            <!-- AI BUTTON -->
+            <a href="chat.html" class="btn btn-gold">
+                <i class="fa-solid fa-robot"></i>
+                Hỏi đáp AI
+            </a>
+
+        </div>
+    </nav>
 
 
     <!-- MAIN CONTENT -->
@@ -562,6 +565,40 @@
 
         </section>
 
+
+        <!-- THỐNG KÊ -->
+        <section class="stats-section" id="stats">
+            <div class="stats-head">
+                <div class="section-label">Thống kê kết quả thực nghiệm</div>
+                <button type="button" class="stats-refresh" id="statsRefresh">
+                    <i class="fa-solid fa-rotate"></i> Làm mới
+                </button>
+            </div>
+
+            <div class="stats-state" id="statsState">Đang tải dữ liệu…</div>
+
+            <div id="statsBody" hidden>
+                <div class="kpi-grid">
+                    <div class="kpi-card"><div class="kpi-label">Phản hồi Pre-Test</div><div class="kpi-value" id="kPre">–</div></div>
+                    <div class="kpi-card"><div class="kpi-label">Phản hồi Post-Test</div><div class="kpi-value" id="kPost">–</div></div>
+                    <div class="kpi-card"><div class="kpi-label">Ghép cặp thành công</div><div class="kpi-value" id="kMatch">–</div><div class="kpi-sub">Cùng mã định danh ở cả hai lần</div></div>
+                    <div class="kpi-card"><div class="kpi-label">Điểm TB Pre → Post</div><div class="kpi-value" id="kAvg">–</div></div>
+                    <div class="kpi-card accent"><div class="kpi-label">Mức thay đổi</div><div class="kpi-value" id="kDelta">–</div><div class="kpi-sub" id="kPct"></div></div>
+                    <div class="kpi-card"><div class="kpi-label">Học sinh tiến bộ</div><div class="kpi-value" id="kImp">–</div><div class="kpi-sub" id="kImpSub"></div></div>
+                </div>
+
+                <div class="stats-panel">
+                    <div class="panel-title">Điểm trung bình theo từng tiêu chí</div>
+                    <div class="effect-note" id="effectNote"></div>
+                    <div class="legend">
+                        <span><i style="background:#294b79"></i>Pre-Test</span>
+                        <span><i style="background:#c5a04c"></i>Post-Test</span>
+                    </div>
+                    <div id="itemList"></div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
 
@@ -574,6 +611,103 @@
         </p>
 
     </footer>
+
+    <script>
+    (function () {
+        const $ = (id) => document.getElementById(id);
+        const fmt = (n, d = 2) => (n == null ? '–' : Number(n).toFixed(d));
+        const sign = (n) => (n > 0 ? '+' : '') + fmt(n);
+
+        function effectText(d) {
+            if (d == null) return '';
+            const a = Math.abs(d);
+            const lv = a < 0.2 ? 'rất nhỏ' : a < 0.5 ? 'nhỏ' : a < 0.8 ? 'trung bình' : 'lớn';
+            return 'Cỡ ảnh hưởng (Cohen\'s d) = ' + fmt(d) + ' (' + lv + ').';
+        }
+
+        function bar(cls, value, max) {
+            const line = document.createElement('div');
+            line.className = 'bar-line';
+            const track = document.createElement('div');
+            track.className = 'bar-track';
+            const fill = document.createElement('div');
+            fill.className = 'bar-fill ' + cls;
+            fill.style.width = '0%';
+            track.appendChild(fill);
+            const num = document.createElement('div');
+            num.className = 'bar-num';
+            num.textContent = fmt(value);
+            line.append(track, num);
+            requestAnimationFrame(() => {
+                fill.style.width = Math.min(100, ((value || 0) / max) * 100) + '%';
+            });
+            return line;
+        }
+
+        function render(d) {
+            const o = d.overall;
+            $('kPre').textContent = d.counts.pre;
+            $('kPost').textContent = d.counts.post;
+            $('kMatch').textContent = d.counts.matched;
+            $('kAvg').textContent = fmt(o.pre) + ' → ' + fmt(o.post);
+
+            const dEl = $('kDelta');
+            dEl.textContent = o.delta == null ? '–' : sign(o.delta);
+            dEl.classList.toggle('kpi-up', o.delta > 0);
+            dEl.classList.toggle('kpi-down', o.delta < 0);
+            $('kPct').textContent = o.pct == null ? '' : (o.pct > 0 ? '+' : '') + o.pct + '% so với Pre-Test';
+
+            $('kImp').textContent = o.improvedPct == null ? '–' : o.improvedPct + '%';
+            $('kImpSub').textContent = o.n ? o.improved + '/' + o.n + ' học sinh có điểm TB tăng' : 'Chưa có cặp Pre/Post khớp mã';
+
+            $('effectNote').textContent = effectText(o.d) + (o.t != null ? ' Thống kê t (cặp) = ' + fmt(o.t) + ', n = ' + o.n + '.' : '');
+
+            const list = $('itemList');
+            list.textContent = '';
+            if (!d.items.length) {
+                const empty = document.createElement('div');
+                empty.className = 'stats-state';
+                empty.textContent = 'Chưa tìm thấy câu hỏi thang điểm trùng tiêu đề ở cả hai biểu mẫu.';
+                list.appendChild(empty);
+            }
+            d.items.forEach((it) => {
+                const row = document.createElement('div');
+                row.className = 'item-row';
+                const top = document.createElement('div');
+                top.className = 'item-top';
+                const label = document.createElement('div');
+                label.className = 'item-label';
+                label.textContent = it.label;
+                const badge = document.createElement('div');
+                badge.className = 'item-delta' + (it.delta > 0 ? ' up' : it.delta < 0 ? ' down' : '');
+                badge.textContent = it.delta == null ? '–' : sign(it.delta);
+                top.append(label, badge);
+                row.append(top, bar('pre', it.pre, d.scaleMax), bar('post', it.post, d.scaleMax));
+                list.appendChild(row);
+            });
+
+            $('statsState').hidden = true;
+            $('statsBody').hidden = false;
+        }
+
+        async function load() {
+            $('statsState').hidden = false;
+            $('statsState').textContent = 'Đang tải dữ liệu…';
+            $('statsBody').hidden = true;
+            try {
+                const res = await fetch('/api/stats');
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.hint || data.error || 'Lỗi không xác định');
+                render(data);
+            } catch (e) {
+                $('statsState').textContent = 'Không tải được thống kê: ' + e.message;
+            }
+        }
+
+        $('statsRefresh').addEventListener('click', load);
+        load();
+    })();
+    </script>
 
 </body>
 </html>
