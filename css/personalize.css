@@ -1080,3 +1080,8 @@
         justify-content: center;
     }
 }
+/* Chữ trong bong bóng của người dùng luôn màu trắng */
+.chat-msg.user .chat-msg-bubble,
+.chat-msg.user .chat-msg-bubble * {
+    color: #ffffff !important;
+}
