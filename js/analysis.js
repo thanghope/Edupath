@@ -123,7 +123,7 @@ class ScoreAnalyzer {
         // Add count info
         const countInfo = document.createElement('small');
         countInfo.className = 'school-count';
-        countInfo.textContent = `(${schools.length} trường)`;
+        countInfo.textContent = `(300 trường)`;
         countInfo.style.cssText = 'color: var(--gray-500); font-size: 0.8rem; margin-left: 8px;';
         schoolSelect.parentElement.querySelector('label')?.appendChild(countInfo);
     }
