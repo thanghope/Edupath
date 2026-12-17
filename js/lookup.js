@@ -137,10 +137,11 @@ function renderTable(data, filters = {}) {
                     uni.code.toLowerCase().includes(keyword.toLowerCase()) ||
                     major.name.toLowerCase().includes(keyword.toLowerCase());
                 const matchYear = !filters.year || score.year.toString() === filters.year;
-                const matchBlock = !filters.block || score.block === filters.block;
+                // score.block có thể là chuỗi "A00; B00; C00"
+                const matchBlock = !filters.block || String(score.block).split(/[;,\/]/).some(b => b.trim().split(' ')[0] === filters.block);
 
-                // Only show THPT scores (thang 30), skip ĐGNL scores (thang 1200)
-                if (score.score > 40) return;
+                // Ẩn điểm ĐGNL (thang lớn), nhưng giữ điểm xét tuyển tổng hợp (thang 90/100)
+                if (score.score > 40 && !/tổng hợp|tích hợp|kết hợp/i.test(score.method || '')) return;
 
                 if (matchName && matchYear && matchBlock) {
                     results.push({
@@ -153,6 +154,7 @@ function renderTable(data, filters = {}) {
                         year: score.year,
                         block: score.block,
                         score: score.score,
+                        scale: getScale(score),
                         method: score.method || 'THPT',
                         note: score.note || '',
                         prev_score: getPreviousYearScore(uni, major.code, score.block, score.year)
@@ -227,7 +229,7 @@ function renderTable(data, filters = {}) {
             <td><span style="background: rgba(255,255,255,0.1); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">${r.block}</span></td>
             <td style="color: #94a3b8; font-size: 0.85rem;">${r.method}</td>
             <td style="color: #94a3b8;">${r.year}</td>
-            <td style="text-align: center;"><span class="score-highlight ${scoreClass}">${r.score}</span></td>
+            <td style="text-align: center;"><span class="score-highlight ${scoreClass}">${r.score}${r.scale !== 30 ? '/' + r.scale : ''}</span></td>
             <td>
                 ${trend}
                 <button class="ask-ai-btn" style="margin-left: 8px; background: rgba(139,92,246,0.2); border: none; color: #a78bfa; padding: 4px 8px; border-radius: 4px; font-size: 0.7rem; cursor: pointer;" title="Hỏi AI">
@@ -240,7 +242,7 @@ function renderTable(data, filters = {}) {
         const goToChat = (e) => {
             if (e) e.stopPropagation();
             
-            const question = `Tư vấn về ngành ${r.major_name} tại ${r.uni_name}. Điểm chuẩn ${r.year} là ${r.score} điểm, khối ${r.block}. Cho tôi biết thêm về cơ hội việc làm và yêu cầu đầu vào?`;
+            const question = `Tư vấn về ngành ${r.major_name} tại ${r.uni_name}. Điểm chuẩn ${r.year} là ${r.score}/${r.scale} điểm, khối ${r.block}. Cho tôi biết thêm về cơ hội việc làm và yêu cầu đầu vào?`;
 
             const majorContext = {
                 majorName: r.major_name,
@@ -286,12 +288,19 @@ function renderTable(data, filters = {}) {
     }
 }
 
+// Thang điểm của bản ghi: field scale, hoặc "(thang 90)" trong method, mặc định 30
+function getScale(entry) {
+    return entry.scale || Number(String(entry.method).match(/thang (\d+)/)?.[1]) || 30;
+}
+
 function getPreviousYearScore(uni, majorCode, block, currentYear) {
     const major = uni.majors?.find(m => m.code === majorCode);
     if (!major) return null;
 
     const prevScore = major.scores?.find(s => s.year === currentYear - 1 && s.block === block);
-    return prevScore ? prevScore.score : null;
+    // Khác thang điểm thì không so tăng/giảm
+    const current = major.scores.find(s => s.year === currentYear && s.block === block);
+    return prevScore && getScale(prevScore) === getScale(current) ? prevScore.score : null;
 }
 
 function getTrend(current, previous) {
