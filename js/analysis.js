@@ -7,6 +7,8 @@ class ScoreAnalyzer {
         this.priorityScores = {};
         this.selectedTarget = null;
         this.currentScores = {};
+        this.schools = [];
+        this.scoreMode = 'thpt'; // 'thpt' (thang 30) | 'dgnl' (thang 100, chỉ Bách Khoa TP.HCM)
 
         this.init();
     }
@@ -103,18 +105,41 @@ class ScoreAnalyzer {
         return 'Miền Trung';
     }
 
+    // ===== HELPERS =====
+    // "Bách Khoa" -> "bach khoa" (để tìm kiếm không phân biệt dấu)
+    normalizeText(value) {
+        return String(value || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/đ/g, 'd')
+            .trim();
+    }
+
+    // Chỉ ĐH Bách Khoa TP.HCM xét điểm ĐGNL thang 100; các trường khác dùng thang 30
+    isDgnlSchoolName(schoolName) {
+        const n = this.normalizeText(schoolName);
+        return n.includes('bach khoa') && (n.includes('hcm') || n.includes('ho chi minh'));
+    }
+
     // ===== POPULATE DROPDOWNS =====
     populateSchools() {
         const schoolSelect = document.getElementById('school-select');
 
         // Get unique schools
         const schools = [...new Set(this.universitiesData.map(u => u.school_name))].filter(s => s).sort();
+        this.schools = schools;
 
         console.log(`Loaded ${schools.length} schools from ${this.universitiesData.length} records`);
 
         if (schools.length === 0) {
             console.error('No schools found in data!');
             schoolSelect.innerHTML = '<option value="">-- Không có dữ liệu trường --</option>';
+            const trigger = document.getElementById('school-trigger');
+            if (trigger) {
+                trigger.disabled = true;
+                document.getElementById('school-value').textContent = 'Không có dữ liệu trường';
+            }
             return;
         }
 
@@ -131,6 +156,124 @@ class ScoreAnalyzer {
         countInfo.textContent = `(300 trường)`;
         countInfo.style.cssText = 'color: var(--gray-500); font-size: 0.8rem; margin-left: 8px;';
         schoolSelect.parentElement.querySelector('label')?.appendChild(countInfo);
+
+        this.setupSchoolCombo();
+    }
+
+    // ===== Ô CHỌN TRƯỜNG: DROPDOWN + TÌM KIẾM =====
+    // Bấm vào mở bảng gồm ô tìm kiếm và danh sách đầy đủ; <select id="school-select"> vẫn giữ (ẩn) làm nguồn giá trị
+    setupSchoolCombo() {
+        const select = document.getElementById('school-select');
+        const trigger = document.getElementById('school-trigger');
+        const valueEl = document.getElementById('school-value');
+        const panel = document.getElementById('school-panel');
+        const input = document.getElementById('school-search');
+        const list = document.getElementById('school-list');
+        if (!select || !trigger || !valueEl || !panel || !input || !list) return;
+
+        const PLACEHOLDER = '-- Chọn trường --';
+        const index = this.schools.map(name => ({ name, key: this.normalizeText(name) }));
+        let visible = [];
+        let active = -1;
+
+        const setActive = (i, scroll = true) => {
+            active = i;
+            list.querySelectorAll('.combo-option').forEach((el, idx) => {
+                const on = idx === i;
+                el.classList.toggle('active', on);
+                if (on && scroll) el.scrollIntoView({ block: 'nearest' });
+            });
+            if (i >= 0) input.setAttribute('aria-activedescendant', `school-opt-${i}`);
+            else input.removeAttribute('aria-activedescendant');
+        };
+
+        const render = (query) => {
+            const terms = this.normalizeText(query).split(/\s+/).filter(Boolean);
+            visible = terms.length
+                ? index.filter(s => terms.every(t => s.key.includes(t)))
+                : index;
+
+            list.innerHTML = '';
+            if (visible.length === 0) {
+                const empty = document.createElement('li');
+                empty.className = 'combo-empty';
+                empty.textContent = 'Không tìm thấy trường phù hợp';
+                list.appendChild(empty);
+                setActive(-1);
+                return;
+            }
+
+            visible.forEach((s, i) => {
+                const li = document.createElement('li');
+                li.className = 'combo-option' + (s.name === select.value ? ' selected' : '');
+                li.id = `school-opt-${i}`;
+                li.setAttribute('role', 'option');
+                li.dataset.index = i;
+                li.textContent = s.name;
+                list.appendChild(li);
+            });
+
+            const selectedIdx = visible.findIndex(s => s.name === select.value);
+            setActive(selectedIdx >= 0 ? selectedIdx : 0, selectedIdx >= 0);
+        };
+
+        const open = () => {
+            panel.hidden = false;
+            trigger.setAttribute('aria-expanded', 'true');
+            input.value = '';
+            render('');
+            input.focus();
+        };
+
+        const close = (returnFocus = false) => {
+            panel.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            if (returnFocus) trigger.focus();
+        };
+
+        const choose = (name) => {
+            select.value = name;
+            valueEl.textContent = select.value || PLACEHOLDER;
+            valueEl.classList.toggle('placeholder', !select.value);
+            close(true);
+            select.dispatchEvent(new Event('change', { bubbles: true }));
+        };
+
+        trigger.addEventListener('click', () => (panel.hidden ? open() : close()));
+        trigger.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowDown' && panel.hidden) {
+                e.preventDefault();
+                open();
+            }
+        });
+
+        input.addEventListener('input', () => render(input.value));
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                if (!visible.length) return;
+                const step = e.key === 'ArrowDown' ? 1 : -1;
+                setActive((active + step + visible.length) % visible.length);
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (active >= 0 && visible[active]) choose(visible[active].name);
+            } else if (e.key === 'Escape') {
+                e.preventDefault();
+                close(true);
+            } else if (e.key === 'Tab') {
+                close();
+            }
+        });
+
+        list.addEventListener('click', (e) => {
+            const li = e.target.closest('.combo-option');
+            if (li && visible[li.dataset.index]) choose(visible[li.dataset.index].name);
+        });
+
+        // Bấm ra ngoài thì đóng
+        document.addEventListener('mousedown', (e) => {
+            if (!panel.hidden && !e.target.closest('.school-combo')) close();
+        });
     }
 
     populateMajors(schoolName) {
@@ -208,6 +351,13 @@ class ScoreAnalyzer {
             this.updateScoreSummary();
         });
 
+        // Score mode (THPT thang 30 / ĐGNL thang 100)
+        document.querySelectorAll('#score-mode .mode-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (this.selectedTarget) this.setScoreMode(btn.dataset.mode);
+            });
+        });
+
         // Analyze button
         document.getElementById('analyze-btn').addEventListener('click', () => {
             this.analyze();
@@ -238,6 +388,10 @@ class ScoreAnalyzer {
         }
 
         // Reset subsequent fields
+        this.selectedTarget = null;
+        this.scoreMode = 'thpt';
+        document.getElementById('score-mode').style.display = 'none';
+        this.applyModeUI('thpt');
         document.getElementById('block-select').disabled = true;
         document.getElementById('block-select').innerHTML = '<option value="">-- Chọn khối --</option>';
         document.getElementById('target-info').style.display = 'none';
@@ -266,19 +420,103 @@ class ScoreAnalyzer {
                 blocks: blocks
             };
 
+            // Trường xét ĐGNL thang 100 (Bách Khoa TP.HCM) có thêm công tắc chọn cách nhập điểm
+            const dgnlEnabled = this.isDgnlSchoolName(this.selectedTarget.school);
+            document.getElementById('score-mode').style.display = dgnlEnabled ? 'block' : 'none';
+            this.scoreMode = dgnlEnabled && score > 30 ? 'dgnl' : 'thpt';
+
             // Populate blocks
             this.populateBlocks(blocks);
+            this.setScoreMode(this.scoreMode);
         }
     }
 
     onBlockChange() {
         const block = document.getElementById('block-select').value;
 
-        if (block && this.examGroups[block]) {
-            this.selectedTarget.block = block;
-            this.renderScoreInputs(block);
-            document.getElementById('score-summary').style.display = 'block';
+        if (this.selectedTarget && block) this.selectedTarget.block = block;
+        if (this.scoreMode === 'thpt') this.refreshScoreInputs();
+    }
+
+    // ===== SCORE MODE: THPT (thang 30) / ĐGNL (thang 100) =====
+    setScoreMode(mode) {
+        this.scoreMode = mode;
+        this.applyModeUI(mode);
+        this.refreshScoreInputs();
+    }
+
+    applyModeUI(mode) {
+        const isDgnl = mode === 'dgnl';
+
+        document.querySelectorAll('#score-mode .mode-btn').forEach(btn => {
+            const on = btn.dataset.mode === mode;
+            btn.classList.toggle('active', on);
+            btn.setAttribute('aria-pressed', on);
+        });
+
+        // ĐGNL: không cần khối thi và chưa cộng điểm ưu tiên
+        document.querySelector('.priority-section').style.display = isDgnl ? 'none' : '';
+        const blockSelect = document.getElementById('block-select');
+        blockSelect.closest('.form-group').style.opacity = isDgnl ? '0.5' : '';
+        if (isDgnl) blockSelect.disabled = true;
+        else if (this.selectedTarget) blockSelect.disabled = false;
+
+        const label = document.querySelector('#score-summary .summary-item:first-child .label');
+        if (label) label.textContent = isDgnl ? 'Điểm ĐGNL:' : 'Tổng điểm 3 môn:';
+
+        const hint = document.getElementById('mode-hint');
+        if (hint) {
+            hint.textContent = isDgnl
+                ? 'Nhập điểm ĐGNL theo thang 100 để so với điểm chuẩn thang 100. Chưa cộng điểm ưu tiên.'
+                : 'Nhập điểm 3 môn theo thang 30.';
         }
+    }
+
+    refreshScoreInputs() {
+        const container = document.getElementById('score-inputs');
+        const summary = document.getElementById('score-summary');
+
+        if (this.scoreMode === 'dgnl') {
+            this.renderDgnlInput();
+            summary.style.display = 'block';
+        } else {
+            const block = document.getElementById('block-select').value;
+            if (block && this.examGroups[block]) {
+                this.renderScoreInputs(block);
+                summary.style.display = 'block';
+            } else {
+                container.innerHTML = '<p class="placeholder-text">Vui lòng chọn khối thi</p>';
+                summary.style.display = 'none';
+                document.getElementById('analyze-btn').disabled = true;
+                return;
+            }
+        }
+
+        this.updateScoreSummary();
+    }
+
+    renderDgnlInput() {
+        const container = document.getElementById('score-inputs');
+
+        container.innerHTML = `
+            <div class="score-input-group score-input-dgnl">
+                <label for="score-dgnl">
+                    <i class="fa-solid fa-book"></i>
+                    Điểm ĐGNL (thang 100)
+                </label>
+                <input type="number"
+                       id="score-dgnl"
+                       data-subject="dgnl"
+                       min="0" max="100" step="0.01"
+                       placeholder="0.0"
+                       value="">
+            </div>
+        `;
+
+        container.querySelector('input').addEventListener('input', (e) => {
+            this.validateScoreInput(e.target);
+            this.updateScoreSummary();
+        });
     }
 
     // ===== RENDER SCORE INPUTS =====
@@ -312,12 +550,13 @@ class ScoreAnalyzer {
 
     validateScoreInput(input) {
         const value = parseFloat(input.value);
+        const max = parseFloat(input.max) || 10;
 
         input.classList.remove('valid', 'invalid');
 
         if (input.value === '') return;
 
-        if (isNaN(value) || value < 0 || value > 10) {
+        if (isNaN(value) || value < 0 || value > max) {
             input.classList.add('invalid');
         } else {
             input.classList.add('valid');
@@ -334,7 +573,8 @@ class ScoreAnalyzer {
 
         inputs.forEach(input => {
             const value = parseFloat(input.value);
-            if (!isNaN(value) && value >= 0 && value <= 10) {
+            const max = parseFloat(input.max) || 10;
+            if (!isNaN(value) && value >= 0 && value <= max) {
                 rawScore += value;
                 validInputs++;
                 this.currentScores[input.dataset.subject] = value;
@@ -345,8 +585,10 @@ class ScoreAnalyzer {
         const region = document.getElementById('region-select').value;
         const object = document.getElementById('object-select').value;
 
-        const regionScore = this.priorityScores.regions[region]?.score || 0;
-        const objectScore = this.priorityScores.objects[object]?.score || 0;
+        // ĐGNL thang 100: chưa áp dụng điểm ưu tiên (thang 30)
+        const isDgnl = this.scoreMode === 'dgnl';
+        const regionScore = isDgnl ? 0 : (this.priorityScores.regions[region]?.score || 0);
+        const objectScore = isDgnl ? 0 : (this.priorityScores.objects[object]?.score || 0);
         const priorityScore = regionScore + objectScore;
 
         const totalScore = rawScore + priorityScore;
@@ -365,8 +607,9 @@ class ScoreAnalyzer {
     }
 
     // ===== ANALYSIS ALGORITHMS =====
-    calculateProbability(currentScore, targetScore) {
-        const gap = currentScore - targetScore;
+    // scale: thang điểm của điểm chuẩn (30 hoặc 100); quy về thang 30 để dùng chung các mốc
+    calculateProbability(currentScore, targetScore, scale = 30) {
+        const gap = (currentScore - targetScore) * 30 / scale;
 
         let probability;
         if (gap >= 2.0) probability = 95;
@@ -406,6 +649,7 @@ class ScoreAnalyzer {
             const actualAllocation = Math.max(0, allocation);
 
             result.push({
+                max: 10,
                 code: subject.code,
                 name: this.getSubjectName(subject.code),
                 current: subject.score,
@@ -421,6 +665,23 @@ class ScoreAnalyzer {
         return result.sort((a, b) => a.priority - b.priority);
     }
 
+    // Phân tích khi nhập điểm ĐGNL: chỉ có một "môn" duy nhất
+    analyzeDgnl(current, gap, scale) {
+        const need = Math.max(0, -gap);
+        const need30 = need * 30 / scale;
+
+        return [{
+            max: scale,
+            code: 'dgnl',
+            name: 'Điểm ĐGNL',
+            current: current,
+            suggested: Math.min(scale, current + need),
+            gap: need,
+            priority: this.getSubjectPriority(need30),
+            status: this.getSubjectStatus(need30)
+        }];
+    }
+
     getSubjectName(code) {
         const names = {
             'toan': 'Toán',
@@ -430,7 +691,8 @@ class ScoreAnalyzer {
             'van': 'Ngữ văn',
             'anh': 'Tiếng Anh',
             'su': 'Lịch sử',
-            'dia': 'Địa lý'
+            'dia': 'Địa lý',
+            'dgnl': 'Điểm ĐGNL'
         };
         if (names[code]) return names[code];
         for (const group of Object.values(this.examGroups)) {
@@ -452,14 +714,22 @@ class ScoreAnalyzer {
         return 'good';
     }
 
-    findAlternatives(currentScore, targetMajorName) {
+    findAlternatives(currentScore, targetMajorName, scale = 30) {
         // Find schools with same or related majors
         const keywords = targetMajorName.toLowerCase().split(' ').filter(w => w.length > 2);
 
         let candidates = this.universitiesData.filter(uni => {
-            // Score should be achievable (current + 2)
             const uniScore = uni.score_2025 || uni.scores?.['2025'] || uni.score || 0;
-            if (uniScore > currentScore + 2) return false;
+
+            // Chỉ so cùng thang điểm: ĐGNL thang 100 -> các ngành cùng trường; thang 30 -> bỏ điểm thang 100
+            if (scale === 100) {
+                if (uni.school_name !== this.selectedTarget.school || uniScore <= 30) return false;
+            } else if (uniScore > 30) {
+                return false;
+            }
+
+            // Score should be achievable (current + 2 trên thang 30)
+            if (uniScore > currentScore + 2 * scale / 30) return false;
 
             // Check if major name contains keywords
             const majorLower = uni.major_name.toLowerCase();
@@ -469,7 +739,7 @@ class ScoreAnalyzer {
         // Calculate probability for each
         candidates = candidates.map(uni => {
             const uniScore = uni.score_2025 || uni.scores?.['2025'] || uni.score || 0;
-            const probability = this.calculateProbability(currentScore, uniScore);
+            const probability = this.calculateProbability(currentScore, uniScore, scale);
             const level = this.getProbabilityLevel(probability);
 
             return {
@@ -568,29 +838,40 @@ class ScoreAnalyzer {
 
     // ===== MAIN ANALYSIS =====
     analyze() {
-        if (this.selectedTarget.score > 30) {
-            alert(`Điểm chuẩn ngành này là ${this.selectedTarget.score} (không phải thang 30), không so được với điểm thi 3 môn.`);
-            return;
-        }
         if (!this.selectedTarget || Object.keys(this.currentScores).length === 0) {
             alert('Vui lòng nhập đầy đủ thông tin!');
             return;
         }
 
-        const totalScore = this.currentTotalScore;
+        const isDgnl = this.scoreMode === 'dgnl';
+        const scale = isDgnl ? 100 : 30;
         const targetScore = this.selectedTarget.score;
+
+        if (!isDgnl && targetScore > 30) {
+            alert(`Điểm chuẩn ngành này là ${targetScore} (không phải thang 30), không so được với điểm thi 3 môn.`
+                + (this.isDgnlSchoolName(this.selectedTarget.school) ? ' Hãy chuyển sang nhập điểm ĐGNL.' : ''));
+            return;
+        }
+        if (isDgnl && targetScore <= 30) {
+            alert(`Điểm chuẩn ngành này là ${targetScore} (thang 30, xét điểm thi THPT), không so được với điểm ĐGNL thang 100. Hãy chuyển sang nhập điểm thi THPT.`);
+            return;
+        }
+
+        const totalScore = this.currentTotalScore;
         const gap = totalScore - targetScore;
         const daysRemaining = this.calculateDaysRemaining();
 
         // Calculate probability
-        const probability = this.calculateProbability(totalScore, targetScore);
+        const probability = this.calculateProbability(totalScore, targetScore, scale);
         const probLevel = this.getProbabilityLevel(probability);
 
         // Analyze subjects
-        const subjectAnalysis = this.allocateTargetScores(this.currentScores, Math.abs(gap));
+        const subjectAnalysis = isDgnl
+            ? this.analyzeDgnl(totalScore, gap, scale)
+            : this.allocateTargetScores(this.currentScores, Math.abs(gap));
 
         // Find alternatives
-        const alternatives = this.findAlternatives(totalScore, this.selectedTarget.major);
+        const alternatives = this.findAlternatives(totalScore, this.selectedTarget.major, scale);
 
         // Generate roadmap
         const roadmap = this.generateRoadmap(subjectAnalysis, daysRemaining);
@@ -605,6 +886,8 @@ class ScoreAnalyzer {
             subjectAnalysis: subjectAnalysis,
             alternatives: alternatives,
             roadmap: roadmap,
+            scoreMode: this.scoreMode,
+            scale: scale,
             daysRemaining: daysRemaining,
             savedAt: new Date().toISOString()
         };
@@ -678,8 +961,8 @@ class ScoreAnalyzer {
                         <span class="target">Mục tiêu: ${subject.suggested.toFixed(1)}</span>
                     </div>
                     <div class="subject-bar">
-                        <div class="subject-bar-fill" style="width: ${subject.current * 10}%"></div>
-                        <div class="subject-bar-target" style="left: ${subject.suggested * 10}%"></div>
+                        <div class="subject-bar-fill" style="width: ${Math.min(100, subject.current / (subject.max || 10) * 100)}%"></div>
+                        <div class="subject-bar-target" style="left: ${Math.min(100, subject.suggested / (subject.max || 10) * 100)}%"></div>
                     </div>
                 </div>
                 <div class="subject-gap">
@@ -758,7 +1041,7 @@ class ScoreAnalyzer {
     askAI() {
         // Build question for AI
         const question = `Tôi vừa làm bài thi thử với kết quả: ${Object.entries(this.currentScores).map(([k, v]) => `${this.getSubjectName(k)}: ${v}`).join(', ')
-            }. Tổng điểm xét tuyển: ${this.currentTotalScore.toFixed(2)}. Mục tiêu: ${this.selectedTarget.major} tại ${this.selectedTarget.school} (điểm chuẩn ${this.selectedTarget.score}). Cho tôi lời khuyên chi tiết để cải thiện?`;
+            }. Tổng điểm xét tuyển: ${this.currentTotalScore.toFixed(2)}${this.scoreMode === 'dgnl' ? ' (điểm ĐGNL, thang 100)' : ''}. Mục tiêu: ${this.selectedTarget.major} tại ${this.selectedTarget.school} (điểm chuẩn ${this.selectedTarget.score}). Cho tôi lời khuyên chi tiết để cải thiện?`;
 
         // Store in session and redirect
         sessionStorage.setItem('edupath_preset_question', question);

@@ -35,6 +35,201 @@
         .logo-text {
             color: #ffffff;
         }
+
+        /* ===== Ô chọn trường có tìm kiếm ===== */
+        .input-card.has-combo {
+            overflow: visible;
+            position: relative;
+            z-index: 20;
+        }
+
+        .input-card.has-combo>.card-header {
+            border-top-left-radius: inherit;
+            border-top-right-radius: inherit;
+        }
+
+        .school-combo {
+            position: relative;
+        }
+
+        .combo-trigger {
+            width: 100%;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            padding: 0.7rem 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            background: #fff;
+            font: inherit;
+            font-size: 0.9rem;
+            color: #1e293b;
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 0.15s, box-shadow 0.15s;
+        }
+
+        .combo-trigger:focus-visible,
+        .combo-trigger[aria-expanded="true"] {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        .combo-value {
+            flex: 1;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .combo-value.placeholder {
+            color: #64748b;
+        }
+
+        .combo-chevron {
+            flex: none;
+            font-size: 0.75rem;
+            color: #475569;
+            transition: transform 0.15s;
+        }
+
+        .combo-trigger[aria-expanded="true"] .combo-chevron {
+            transform: rotate(180deg);
+        }
+
+        .combo-panel {
+            position: absolute;
+            z-index: 50;
+            left: 0;
+            right: 0;
+            top: calc(100% + 6px);
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+            overflow: hidden;
+        }
+
+        .combo-panel[hidden] {
+            display: none;
+        }
+
+        .combo-search {
+            position: relative;
+            padding: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .combo-search i {
+            position: absolute;
+            left: 1.15rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+            font-size: 0.8rem;
+            pointer-events: none;
+        }
+
+        .combo-search input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.55rem 0.75rem 0.55rem 2.1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font: inherit;
+            font-size: 0.88rem;
+            color: #1e293b;
+        }
+
+        .combo-search input:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        .combo-list {
+            margin: 0;
+            padding: 6px;
+            list-style: none;
+            max-height: 260px;
+            overflow-y: auto;
+        }
+
+        .combo-option {
+            padding: 0.55rem 0.7rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .combo-option.active {
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+
+        .combo-option.selected {
+            font-weight: 600;
+        }
+
+        .combo-empty {
+            padding: 0.8rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+
+        /* ===== Chọn cách nhập điểm (THPT / ĐGNL) ===== */
+        .score-mode {
+            margin-bottom: 1rem;
+        }
+
+        .mode-tabs {
+            display: flex;
+            gap: 4px;
+            padding: 4px;
+            background: #f1f5f9;
+            border-radius: 12px;
+        }
+
+        .mode-btn {
+            flex: 1;
+            padding: 0.6rem 0.8rem;
+            border: 0;
+            border-radius: 9px;
+            background: transparent;
+            color: #475569;
+            font: inherit;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+        }
+
+        .mode-btn small {
+            font-weight: 400;
+            opacity: 0.75;
+        }
+
+        .mode-btn.active {
+            background: #fff;
+            color: #1e3a5f;
+            box-shadow: 0 1px 4px rgba(15, 23, 42, 0.15);
+        }
+
+        .mode-hint {
+            margin: 0.6rem 0 0;
+            font-size: 0.82rem;
+            color: #64748b;
+        }
+
+        .score-input-dgnl {
+            grid-column: 1 / -1;
+        }
     </style>
 </head>
 
@@ -74,7 +269,7 @@
             <!-- Input Section -->
             <div class="input-section">
                 <!-- Step 1: Chọn mục tiêu -->
-                <div class="input-card">
+                <div class="input-card has-combo">
                     <div class="card-header">
                         <span class="step-badge">1</span>
                         <h2>Chọn mục tiêu</h2>
@@ -82,8 +277,25 @@
                     <div class="card-body">
                         <div class="form-row">
                             <div class="form-group">
-                                <label for="school-select">Trường đại học</label>
-                                <select id="school-select">
+                                <label for="school-trigger">Trường đại học</label>
+                                <div class="school-combo">
+                                    <button type="button" class="combo-trigger" id="school-trigger"
+                                        aria-haspopup="listbox" aria-expanded="false" aria-controls="school-list">
+                                        <span class="combo-value placeholder" id="school-value">-- Chọn trường --</span>
+                                        <i class="fa-solid fa-chevron-down combo-chevron"></i>
+                                    </button>
+                                    <div class="combo-panel" id="school-panel" hidden>
+                                        <div class="combo-search">
+                                            <i class="fa-solid fa-magnifying-glass"></i>
+                                            <input type="text" id="school-search" placeholder="Tìm trường..."
+                                                autocomplete="off" role="combobox" aria-expanded="true"
+                                                aria-controls="school-list" aria-autocomplete="list">
+                                        </div>
+                                        <ul class="combo-list" id="school-list" role="listbox"></ul>
+                                    </div>
+                                </div>
+                                <!-- Giữ lại làm nguồn giá trị cho analysis.js -->
+                                <select id="school-select" style="display: none;" aria-hidden="true" tabindex="-1">
                                     <option value="">-- Chọn trường --</option>
                                 </select>
                             </div>
@@ -116,9 +328,22 @@
                         <h2>Nhập điểm thi thử</h2>
                     </div>
                     <div class="card-body">
+                        <div class="score-mode" id="score-mode" style="display: none;">
+                            <div class="mode-tabs" role="group" aria-label="Cách nhập điểm">
+                                <button type="button" class="mode-btn active" data-mode="thpt" aria-pressed="true">
+                                    Điểm thi THPT <small>(thang 30)</small>
+                                </button>
+                                <button type="button" class="mode-btn" data-mode="dgnl" aria-pressed="false">
+                                    Điểm ĐGNL <small>(thang 100)</small>
+                                </button>
+                            </div>
+                            <p class="mode-hint" id="mode-hint"></p>
+                        </div>
+
                         <div class="score-inputs" id="score-inputs">
                             <p class="placeholder-text">Vui lòng chọn trường và ngành trước</p>
                         </div>
+                        
 
                         <div class="priority-section">
                             <div class="form-row">
