@@ -56,12 +56,9 @@ class ScoreAnalyzer {
                         || major.scores?.find(s => s.year === 2025)
                         || major.scores?.[0];
 
-                    // Get all blocks for this major
-                    const blocks = [...new Set(
-                        major.scores
-                            ?.filter(s => s.method === 'THPT')
-                            ?.map(s => s.block) || ['A00']
-                    )];
+                    // Khối của năm đang hiển thị điểm chuẩn; chuỗi "A00; B00" được tách thành từng khối
+                    const sameYear = major.scores?.filter(s => s.year === scoreEntry?.year) || [];
+                    const blocks = [...new Set(sameYear.flatMap(s => this.parseBlocks(s.block)))];
 
                     flatData.push({
                         id: `${uni.code}-${major.code}`,
@@ -70,7 +67,7 @@ class ScoreAnalyzer {
                         major_code: major.code,
                         major_name: major.name,
                         exam_groups: blocks,
-                        block: scoreEntry?.block || 'A00',
+                        block: blocks[0] || '',
                         score_2025: scoreEntry?.score || 0,
                         scores: {
                             '2025': scoreEntry?.score || 0
@@ -87,6 +84,14 @@ class ScoreAnalyzer {
         });
 
         return flatData;
+    }
+
+    // "A00; D01 (Nam)" -> ["A00", "D01"]; bỏ qua giá trị không phải mã tổ hợp
+    parseBlocks(value) {
+        return String(value || '')
+            .split(/[;,\/]/)
+            .map(part => part.trim().match(/^[A-Z]\d{2}/)?.[0])
+            .filter(Boolean);
     }
 
     getRegionFromLocation(location) {
@@ -427,7 +432,12 @@ class ScoreAnalyzer {
             'su': 'Lịch sử',
             'dia': 'Địa lý'
         };
-        return names[code] || code;
+        if (names[code]) return names[code];
+        for (const group of Object.values(this.examGroups)) {
+            const i = group.subject_codes.indexOf(code);
+            if (i >= 0) return group.subjects[i];
+        }
+        return code;
     }
 
     getSubjectPriority(gap) {
@@ -558,6 +568,10 @@ class ScoreAnalyzer {
 
     // ===== MAIN ANALYSIS =====
     analyze() {
+        if (this.selectedTarget.score > 30) {
+            alert(`Điểm chuẩn ngành này là ${this.selectedTarget.score} (không phải thang 30), không so được với điểm thi 3 môn.`);
+            return;
+        }
         if (!this.selectedTarget || Object.keys(this.currentScores).length === 0) {
             alert('Vui lòng nhập đầy đủ thông tin!');
             return;

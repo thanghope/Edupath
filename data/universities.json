@@ -7091,43 +7091,38 @@
         "note": "Thang điểm 30."
       },
       {
-  "code": "QHS09",
-  "officialCode": "7140201 (QHS09 từ 2025; nhóm GD5: 2023-2024)",
+  "code": "QHS-10",
+  "officialCode": "QHS09 (2025); GD5 (2023-2024)",
   "name": "Giáo dục Mầm non",
-  "quota": 150,
+  "quota": null,
   "scores": [
-    {
-      "year": 2023,
-      "block": "A00; B00; C00; D01",
-      "score": 25.39,
-      "method": "THPT (không thi năng khiếu)",
-      "blockEstimated": false
-    },
-    {
-      "year": 2024,
-      "block": "A00; B00; C00; D01",
-      "score": 27.85,
-      "method": "THPT (không thi năng khiếu)",
-      "blockEstimated": false
-    },
-    {
-      "year": 2025,
-      "block": "A00; B00; C00; D01",
-      "score": 27.8,
-      "method": "THPT / Quy đổi chung (không thi năng khiếu)",
-      "blockEstimated": false
-    },
-    {
-      "year": 2026,
-      "block": "A00; C00; C01; C02; C03; C04; D01; D04",
-      "score": 25.85,
-      "method": "THPT / Quy đổi chung (không thi năng khiếu)",
-      "blockEstimated": false
-    }
-  ],
-  "note": "Thang điểm 30. Ngành này tại QHS xét tuyển văn hóa thuần túy (kết hợp bài thi ĐGNL HSA với các mã tổ hợp Q01–Q10, Q21), không tổ chức thi năng khiếu khối M. Mã QHS10 là Giáo dục Tiểu học."
-},
+    { "year": 2023, "block": "A00", "score": 25.39, "method": "THPT", "blockEstimated": false },
+    { "year": 2023, "block": "B00", "score": 25.39, "method": "THPT", "blockEstimated": false },
+    { "year": 2023, "block": "C00", "score": 25.39, "method": "THPT", "blockEstimated": false },
+    { "year": 2023, "block": "D01", "score": 25.39, "method": "THPT", "blockEstimated": false },
 
+    { "year": 2024, "block": "A00", "score": 27.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2024, "block": "B00", "score": 27.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2024, "block": "C00", "score": 27.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2024, "block": "D01", "score": 27.85, "method": "THPT", "blockEstimated": false },
+
+    { "year": 2025, "block": "A00", "score": 27.8, "method": "THPT", "blockEstimated": false },
+    { "year": 2025, "block": "B00", "score": 27.8, "method": "THPT", "blockEstimated": false },
+    { "year": 2025, "block": "C00", "score": 27.8, "method": "THPT", "blockEstimated": false },
+    { "year": 2025, "block": "D01", "score": 27.8, "method": "THPT", "blockEstimated": false },
+    { "year": 2025, "block": "C14", "score": 27.8, "method": "THPT", "blockEstimated": false },
+
+    { "year": 2026, "block": "A00", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "C00", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "C01", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "C02", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "C03", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "C04", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "D01", "score": 25.85, "method": "THPT", "blockEstimated": false },
+    { "year": 2026, "block": "D04", "score": 25.85, "method": "THPT", "blockEstimated": false }
+  ],
+  "note": "Thang điểm 30."
+},
       {
         "code": "QHS-11",
         "officialCode": "QHS11 (nhóm GD3: 2023-2024)",
@@ -47753,40 +47748,105 @@
       "location": "TP.HCM",
       "majors": [
         {
-          "code": "HCMUT-1",
-          "name": "Khoa học Máy tính",
-          "quota": 183,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 28,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 28,
-              "method": "THPT"
-            }
-          ]
-        },
+  "code": "HCMUT-1",
+  "officialCode": "106",
+  "name": "Khoa học Máy tính",
+  "quota": 240,
+  "scores": [
+    { "year": 2023, "block": "A00", "score": 79.84, "scale": 90, "method": "Xét tuyển tổng hợp" },
+    { "year": 2023, "block": "A01", "score": 79.84, "scale": 90, "method": "Xét tuyển tổng hợp" },
+
+    { "year": 2024, "block": "A00", "score": 84.16, "scale": 90, "method": "Xét tuyển tổng hợp" },
+    { "year": 2024, "block": "A01", "score": 84.16, "scale": 90, "method": "Xét tuyển tổng hợp" },
+
+    { "year": 2025, "block": "A00", "score": 85.41, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2025, "block": "A01", "score": 85.41, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2025, "block": "X06", "score": 85.41, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2025, "block": "X07", "score": 85.41, "scale": 100, "method": "Xét tuyển tổng hợp" },
+
+    { "year": 2026, "block": "A00", "score": 85.45, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2026, "block": "A01", "score": 85.45, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2026, "block": "X06", "score": 85.45, "scale": 100, "method": "Xét tuyển tổng hợp" },
+    { "year": 2026, "block": "X07", "score": 85.45, "scale": 100, "method": "Xét tuyển tổng hợp" }
+  ],
+  "note": "Điểm xét tuyển tổng hợp, không phải tổng 3 môn thang 30. Thang 90 (2023-2024), thang 100 (2025-2026)."
+},
         {
           "code": "HCMUT-2",
           "name": "Kỹ thuật Máy tính",
           "quota": 161,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 78.26,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 78.26,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 27.5,
-              "method": "THPT"
+              "score": 82.87,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 27.5,
-              "method": "THPT"
+              "score": 82.87,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 82.91,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 82.91,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 82.91,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 82.91,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 84.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 84.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 84.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 84.98,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47794,58 +47854,19 @@
           "code": "HCMUT-3",
           "name": "Công nghệ thông tin",
           "quota": 111,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 27.3,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 27.3,
-              "method": "THPT"
-            }
-          ]
+          "scores": []
         },
         {
           "code": "HCMUT-4",
           "name": "Kỹ thuật phần mềm",
           "quota": 110,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 27,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 27,
-              "method": "THPT"
-            }
-          ]
+          "scores": []
         },
         {
           "code": "HCMUT-5",
           "name": "Trí tuệ nhân tạo",
           "quota": 134,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 27.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 27.5,
-              "method": "THPT"
-            }
-          ]
+          "scores": []
         },
         {
           "code": "HCMUT-6",
@@ -47853,16 +47874,76 @@
           "quota": 194,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 26.5,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 26.5,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47872,16 +47953,76 @@
           "quota": 134,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 26.8,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 26.8,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47891,16 +48032,76 @@
           "quota": 221,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 66.59,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 27,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 27,
-              "method": "THPT"
+              "score": 80.03,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 80.77,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 84.29,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47910,16 +48111,76 @@
           "quota": 180,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 58.49,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 58.49,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 25,
-              "method": "THPT"
+              "score": 73.89,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 25,
-              "method": "THPT"
+              "score": 73.89,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 80.75,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 80.75,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 80.75,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 80.75,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47929,16 +48190,76 @@
           "quota": 114,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 68.73,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 68.73,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 26,
-              "method": "THPT"
+              "score": 78.22,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 26,
-              "method": "THPT"
+              "score": 78.22,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 76.34,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 76.34,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 76.34,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 76.34,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 79.3,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 79.3,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 79.3,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 79.3,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47948,22 +48269,112 @@
           "quota": 166,
           "scores": [
             {
-              "year": 2024,
+              "year": 2023,
               "block": "A00",
-              "score": 24.5,
-              "method": "THPT"
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "B00",
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "D07",
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
-              "block": "A01",
-              "score": 24.5,
-              "method": "THPT"
+              "block": "A00",
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "B00",
-              "score": 24.5,
-              "method": "THPT"
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2024,
+              "block": "D07",
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "B08",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X10",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X11",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "B08",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X10",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X11",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47973,16 +48384,112 @@
           "quota": 154,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "B00",
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "D07",
+              "score": 70.83,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 24,
-              "method": "THPT"
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "B00",
-              "score": 24,
-              "method": "THPT"
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2024,
+              "block": "D07",
+              "score": 77.36,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "B08",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X10",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X11",
+              "score": 75.43,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "B08",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X10",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X11",
+              "score": 79.08,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -47992,22 +48499,124 @@
           "quota": 84,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 54.0,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 54.0,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "B00",
+              "score": 54.0,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "D07",
+              "score": 54.0,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 23.5,
-              "method": "THPT"
+              "score": 61.98,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 23.5,
-              "method": "THPT"
+              "score": 61.98,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "B00",
-              "score": 23.5,
-              "method": "THPT"
+              "score": 61.98,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2024,
+              "block": "D07",
+              "score": 61.98,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "B00",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X11",
+              "score": 60.93,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "B00",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X11",
+              "score": 69.38,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -48017,16 +48626,76 @@
           "quota": 98,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 55.4,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 55.4,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 24,
-              "method": "THPT"
+              "score": 62.01,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 24,
-              "method": "THPT"
+              "score": 62.01,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 55.05,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 55.05,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 55.05,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 55.05,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 68.69,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 68.69,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 68.69,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 68.69,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -48036,16 +48705,88 @@
           "quota": 129,
           "scores": [
             {
-              "year": 2024,
-              "block": "V00",
-              "score": 25,
-              "method": "THPT"
+              "year": 2023,
+              "block": "A01",
+              "score": 59.36,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "C01",
+              "score": 59.36,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
-              "block": "V01",
-              "score": 25,
-              "method": "THPT"
+              "block": "A01",
+              "score": 70.85,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2024,
+              "block": "C01",
+              "score": 70.85,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 67.42,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 67.42,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "C01",
+              "score": 67.42,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 67.42,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 67.42,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 71.57,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 71.57,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "C01",
+              "score": 71.57,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 71.57,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 71.57,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -48055,22 +48796,148 @@
           "quota": 130,
           "scores": [
             {
+              "year": 2023,
+              "block": "A00",
+              "score": 65.17,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "A01",
+              "score": 65.17,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "D01",
+              "score": 65.17,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2023,
+              "block": "D07",
+              "score": 65.17,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
               "year": 2024,
               "block": "A00",
-              "score": 25.5,
-              "method": "THPT"
+              "score": 77.28,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "A01",
-              "score": 25.5,
-              "method": "THPT"
+              "score": 77.28,
+              "method": "Tổng hợp (thang 90)"
             },
             {
               "year": 2024,
               "block": "D01",
-              "score": 25.5,
-              "method": "THPT"
+              "score": 77.28,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2024,
+              "block": "D07",
+              "score": 77.28,
+              "method": "Tổng hợp (thang 90)"
+            },
+            {
+              "year": 2025,
+              "block": "A00",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "A01",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X06",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D01",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X27",
+              "score": 75.98,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X27",
+              "score": 80.17,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         },
@@ -48080,22 +48947,100 @@
           "quota": 215,
           "scores": [
             {
-              "year": 2024,
+              "year": 2025,
               "block": "A00",
-              "score": 25,
-              "method": "THPT"
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
             },
             {
-              "year": 2024,
+              "year": 2025,
               "block": "A01",
-              "score": 25,
-              "method": "THPT"
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
             },
             {
-              "year": 2024,
+              "year": 2025,
+              "block": "X06",
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X07",
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
               "block": "D01",
-              "score": 25,
-              "method": "THPT"
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "D07",
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X26",
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2025,
+              "block": "X27",
+              "score": 71.24,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A00",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "A01",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X06",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X07",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D01",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "D07",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X26",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
+            },
+            {
+              "year": 2026,
+              "block": "X27",
+              "score": 73.59,
+              "method": "Tổng hợp (thang 100)"
             }
           ]
         }

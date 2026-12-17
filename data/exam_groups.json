@@ -1,82 +1,587 @@
 {
     "A00": {
         "name": "Khối A00",
-        "subjects": ["Toán", "Vật lý", "Hóa học"],
-        "subject_codes": ["toan", "ly", "hoa"]
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Hóa học"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "hoa"
+        ]
     },
     "A01": {
         "name": "Khối A01",
-        "subjects": ["Toán", "Vật lý", "Tiếng Anh"],
-        "subject_codes": ["toan", "ly", "anh"]
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "anh"
+        ]
     },
     "A02": {
         "name": "Khối A02",
-        "subjects": ["Toán", "Vật lý", "Sinh học"],
-        "subject_codes": ["toan", "ly", "sinh"]
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Sinh học"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "sinh"
+        ]
     },
     "B00": {
         "name": "Khối B00",
-        "subjects": ["Toán", "Hóa học", "Sinh học"],
-        "subject_codes": ["toan", "hoa", "sinh"]
+        "subjects": [
+            "Toán",
+            "Hóa học",
+            "Sinh học"
+        ],
+        "subject_codes": [
+            "toan",
+            "hoa",
+            "sinh"
+        ]
+    },
+    "B03": {
+        "name": "Khối B03",
+        "subjects": [
+            "Toán",
+            "Sinh học",
+            "Ngữ văn"
+        ],
+        "subject_codes": [
+            "toan",
+            "sinh",
+            "van"
+        ]
     },
     "B08": {
         "name": "Khối B08",
-        "subjects": ["Toán", "Sinh học", "Tiếng Anh"],
-        "subject_codes": ["toan", "sinh", "anh"]
+        "subjects": [
+            "Toán",
+            "Sinh học",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "sinh",
+            "anh"
+        ]
     },
     "C00": {
         "name": "Khối C00",
-        "subjects": ["Ngữ văn", "Lịch sử", "Địa lý"],
-        "subject_codes": ["van", "su", "dia"]
+        "subjects": [
+            "Ngữ văn",
+            "Lịch sử",
+            "Địa lý"
+        ],
+        "subject_codes": [
+            "van",
+            "su",
+            "dia"
+        ]
     },
     "C01": {
         "name": "Khối C01",
-        "subjects": ["Ngữ văn", "Toán", "Vật lý"],
-        "subject_codes": ["van", "toan", "ly"]
+        "subjects": [
+            "Ngữ văn",
+            "Toán",
+            "Vật lý"
+        ],
+        "subject_codes": [
+            "van",
+            "toan",
+            "ly"
+        ]
     },
     "C02": {
         "name": "Khối C02",
-        "subjects": ["Ngữ văn", "Toán", "Hóa học"],
-        "subject_codes": ["van", "toan", "hoa"]
+        "subjects": [
+            "Ngữ văn",
+            "Toán",
+            "Hóa học"
+        ],
+        "subject_codes": [
+            "van",
+            "toan",
+            "hoa"
+        ]
+    },
+    "C03": {
+        "name": "Khối C03",
+        "subjects": [
+            "Ngữ văn",
+            "Toán",
+            "Lịch sử"
+        ],
+        "subject_codes": [
+            "van",
+            "toan",
+            "su"
+        ]
+    },
+    "C04": {
+        "name": "Khối C04",
+        "subjects": [
+            "Ngữ văn",
+            "Toán",
+            "Địa lý"
+        ],
+        "subject_codes": [
+            "van",
+            "toan",
+            "dia"
+        ]
+    },
+    "C14": {
+        "name": "Khối C14",
+        "subjects": [
+            "Ngữ văn",
+            "Toán",
+            "GDCD"
+        ],
+        "subject_codes": [
+            "van",
+            "toan",
+            "gdcd"
+        ]
+    },
+    "C19": {
+        "name": "Khối C19",
+        "subjects": [
+            "Ngữ văn",
+            "Lịch sử",
+            "GDCD"
+        ],
+        "subject_codes": [
+            "van",
+            "su",
+            "gdcd"
+        ]
+    },
+    "C20": {
+        "name": "Khối C20",
+        "subjects": [
+            "Ngữ văn",
+            "Địa lý",
+            "GDCD"
+        ],
+        "subject_codes": [
+            "van",
+            "dia",
+            "gdcd"
+        ]
     },
     "D01": {
         "name": "Khối D01",
-        "subjects": ["Toán", "Ngữ văn", "Tiếng Anh"],
-        "subject_codes": ["toan", "van", "anh"]
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "anh"
+        ]
+    },
+    "D02": {
+        "name": "Khối D02",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Nga"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "nga"
+        ]
+    },
+    "D03": {
+        "name": "Khối D03",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Pháp"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "phap"
+        ]
+    },
+    "D04": {
+        "name": "Khối D04",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Trung"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "trung"
+        ]
+    },
+    "D05": {
+        "name": "Khối D05",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Đức"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "duc"
+        ]
+    },
+    "D06": {
+        "name": "Khối D06",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Tiếng Nhật"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "nhat"
+        ]
     },
     "D07": {
         "name": "Khối D07",
-        "subjects": ["Toán", "Hóa học", "Tiếng Anh"],
-        "subject_codes": ["toan", "hoa", "anh"]
+        "subjects": [
+            "Toán",
+            "Hóa học",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "hoa",
+            "anh"
+        ]
     },
     "D08": {
         "name": "Khối D08",
-        "subjects": ["Toán", "Sinh học", "Tiếng Anh"],
-        "subject_codes": ["toan", "sinh", "anh"]
+        "subjects": [
+            "Toán",
+            "Sinh học",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "sinh",
+            "anh"
+        ]
     },
     "D09": {
         "name": "Khối D09",
-        "subjects": ["Toán", "Lịch sử", "Tiếng Anh"],
-        "subject_codes": ["toan", "su", "anh"]
+        "subjects": [
+            "Toán",
+            "Lịch sử",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "su",
+            "anh"
+        ]
     },
     "D10": {
         "name": "Khối D10",
-        "subjects": ["Toán", "Địa lý", "Tiếng Anh"],
-        "subject_codes": ["toan", "dia", "anh"]
+        "subjects": [
+            "Toán",
+            "Địa lý",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "dia",
+            "anh"
+        ]
     },
-    "X06": {
-        "name": "Khối X06",
-        "subjects": ["Toán", "Vật lý", "Tin Học"],
-        "subject_codes": ["toan", "ly", "tin"]
+    "D14": {
+        "name": "Khối D14",
+        "subjects": [
+            "Ngữ văn",
+            "Lịch sử",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "van",
+            "su",
+            "anh"
+        ]
     },
-    "X26": {
-        "name": "Khối X26",
-        "subjects": ["Toán", "Tiếng Anh", "Tin Học"],
-        "subject_codes": ["toan", "anh", "tin"]
+    "D15": {
+        "name": "Khối D15",
+        "subjects": [
+            "Ngữ văn",
+            "Địa lý",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "van",
+            "dia",
+            "anh"
+        ]
+    },
+    "D66": {
+        "name": "Khối D66",
+        "subjects": [
+            "Ngữ văn",
+            "GDCD",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "van",
+            "gdcd",
+            "anh"
+        ]
+    },
+    "D78": {
+        "name": "Khối D78",
+        "subjects": [
+            "Ngữ văn",
+            "Khoa học xã hội",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "van",
+            "khxh",
+            "anh"
+        ]
+    },
+    "D90": {
+        "name": "Khối D90",
+        "subjects": [
+            "Toán",
+            "Khoa học tự nhiên",
+            "Tiếng Anh"
+        ],
+        "subject_codes": [
+            "toan",
+            "khtn",
+            "anh"
+        ]
+    },
+    "H00": {
+        "name": "Khối H00",
+        "subjects": [
+            "Ngữ văn",
+            "Năng khiếu vẽ 1",
+            "Năng khiếu vẽ 2"
+        ],
+        "subject_codes": [
+            "van",
+            "ve1",
+            "ve2"
+        ]
+    },
+    "H01": {
+        "name": "Khối H01",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Vẽ mỹ thuật"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "ve"
+        ]
     },
     "M00": {
         "name": "Khối M00",
-        "subjects": ["Toán", "Ngữ văn", "Năng khiếu"],
-        "subject_codes": ["toan", "van", "nang-khieu"]
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Năng khiếu"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "nang-khieu"
+        ]
+    },
+    "M01": {
+        "name": "Khối M01",
+        "subjects": [
+            "Ngữ văn",
+            "Lịch sử",
+            "Năng khiếu"
+        ],
+        "subject_codes": [
+            "van",
+            "su",
+            "nk"
+        ]
+    },
+    "N00": {
+        "name": "Khối N00",
+        "subjects": [
+            "Ngữ văn",
+            "Năng khiếu 1",
+            "Năng khiếu 2"
+        ],
+        "subject_codes": [
+            "van",
+            "nk1",
+            "nk2"
+        ]
+    },
+    "T00": {
+        "name": "Khối T00",
+        "subjects": [
+            "Toán",
+            "Sinh học",
+            "Năng khiếu TDTT"
+        ],
+        "subject_codes": [
+            "toan",
+            "sinh",
+            "tdtt"
+        ]
+    },
+    "T01": {
+        "name": "Khối T01",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Năng khiếu TDTT"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "tdtt"
+        ]
+    },
+    "V00": {
+        "name": "Khối V00",
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Vẽ mỹ thuật"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "ve"
+        ]
+    },
+    "V01": {
+        "name": "Khối V01",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "Vẽ mỹ thuật"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "ve"
+        ]
+    },
+    "V02": {
+        "name": "Khối V02",
+        "subjects": [
+            "Toán",
+            "Tiếng Anh",
+            "Vẽ mỹ thuật"
+        ],
+        "subject_codes": [
+            "toan",
+            "anh",
+            "ve"
+        ]
+    },
+    "X01": {
+        "name": "Khối X01",
+        "subjects": [
+            "Toán",
+            "Ngữ văn",
+            "GD Kinh tế và Pháp luật"
+        ],
+        "subject_codes": [
+            "toan",
+            "van",
+            "ktpl"
+        ]
+    },
+    "X06": {
+        "name": "Khối X06",
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Tin Học"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "tin"
+        ]
+    },
+    "X07": {
+        "name": "Khối X07",
+        "subjects": [
+            "Toán",
+            "Vật lý",
+            "Công nghệ công nghiệp"
+        ],
+        "subject_codes": [
+            "toan",
+            "ly",
+            "cn"
+        ]
+    },
+    "X26": {
+        "name": "Khối X26",
+        "subjects": [
+            "Toán",
+            "Tiếng Anh",
+            "Tin Học"
+        ],
+        "subject_codes": [
+            "toan",
+            "anh",
+            "tin"
+        ]
+    },
+    "X70": {
+        "name": "Khối X70",
+        "subjects": [
+            "Ngữ văn",
+            "Lịch sử",
+            "GD Kinh tế và Pháp luật"
+        ],
+        "subject_codes": [
+            "van",
+            "su",
+            "ktpl"
+        ]
+    },
+    "X74": {
+        "name": "Khối X74",
+        "subjects": [
+            "Ngữ văn",
+            "Địa lý",
+            "GD Kinh tế và Pháp luật"
+        ],
+        "subject_codes": [
+            "van",
+            "dia",
+            "ktpl"
+        ]
     }
 }
