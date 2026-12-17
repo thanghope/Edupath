@@ -53123,295 +53123,73 @@
               "year": 2025,
               "block": "A00 (Nam - Vùng 2)",
               "score": 24.63,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "C00 (Nam - Vùng 2)",
               "score": 24.63,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "D01 (Nam - Vùng 2)",
               "score": 24.63,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "A00 (Nữ - Vùng 2)",
               "score": 26.09,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "C00 (Nữ - Vùng 2)",
               "score": 26.09,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "D01 (Nữ - Vùng 2)",
               "score": 26.09,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "A00 (Nam - Phía Bắc)",
               "score": 21.23,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "C00 (Nam - Phía Bắc)",
               "score": 21.23,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "D01 (Nam - Phía Bắc)",
               "score": 21.23,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "A00 (Nữ - Phía Bắc)",
               "score": 24.3,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "C00 (Nữ - Phía Bắc)",
               "score": 24.3,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "D01 (Nữ - Phía Bắc)",
               "score": 24.3,
-              "method": "THPT + ĐGNL BCA"
-            }
-          ]
-        },
-        {
-          "code": "APSS-2",
-          "name": "Nghiệp vụ Cảnh sát",
-          "quota": 84,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 26,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "C00",
-              "score": 26,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "APSS-3",
-          "name": "Trinh sát An ninh",
-          "quota": 195,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 26.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "C00",
-              "score": 26.5,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "APSS-4",
-          "name": "Kỹ thuật Hình sự",
-          "quota": 211,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 25.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "B00",
-              "score": 25.5,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "APSS-5",
-          "name": "Luật",
-          "quota": 198,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 25,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "C00",
-              "score": 25,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "D01",
-              "score": 25,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "APSS-6",
-          "name": "Công nghệ thông tin",
-          "quota": 100,
-          "scores": [
-            {
-              "year": 2024,
-              "block": "A00",
-              "score": 25.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2024,
-              "block": "A01",
-              "score": 25.5,
-              "method": "THPT"
-            },
-            {
-              "year": 2025,
-              "block": "A00 (Nam - Toàn quốc)",
-              "score": 21.98,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A01 (Nam - Toàn quốc)",
-              "score": 21.98,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nam - Toàn quốc)",
-              "score": 22.23,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A01 (Nam - Toàn quốc)",
-              "score": 22.23,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "X26 (Nam - Toàn quốc)",
-              "score": 22.23,
-              "method": "THPT + ĐGNL BCA"
-            }
-          ]
-        },
-        {
-          "code": "APSS-7",
-          "name": "An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao",
-          "quota": 150,
-          "scores": [
-            {
-              "year": 2025,
-              "block": "A00 (Nam - Phía Bắc)",
-              "score": 24.48,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A01 (Nam - Phía Bắc)",
-              "score": 24.48,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A00 (Nữ - Phía Bắc)",
-              "score": 24.69,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A01 (Nữ - Phía Bắc)",
-              "score": 24.69,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A00 (Nam - Phía Nam)",
-              "score": 20.63,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2025,
-              "block": "A00 (Nữ - Phía Nam)",
-              "score": 24.15,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nam - Phía Bắc)",
-              "score": 19.01,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A01 (Nam - Phía Bắc)",
-              "score": 19.01,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "X26 (Nam - Phía Bắc)",
-              "score": 19.01,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nữ - Phía Bắc)",
-              "score": 24.07,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A01 (Nữ - Phía Bắc)",
-              "score": 24.07,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "X26 (Nữ - Phía Bắc)",
-              "score": 24.07,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nam - Phía Nam)",
-              "score": 21.33,
-              "method": "THPT + ĐGNL BCA"
-            },
-            {
-              "year": 2026,
-              "block": "A00 (Nữ - Phía Nam)",
-              "score": 23.07,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             }
           ]
         }
@@ -53450,73 +53228,73 @@
               "year": 2025,
               "block": "A00 (Nam - Vùng 2)",
               "score": 23.71,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "C00 (Nam - Vùng 2)",
               "score": 23.71,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "D01 (Nam - Vùng 2)",
               "score": 23.71,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "A00 (Nữ - Vùng 2)",
               "score": 26.01,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "C00 (Nữ - Vùng 2)",
               "score": 26.01,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2025,
               "block": "D01 (Nữ - Vùng 2)",
               "score": 26.01,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "A00 (Nam)",
               "score": 21.61,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "C00 (Nam)",
               "score": 21.61,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "D01 (Nam)",
               "score": 21.61,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "A00 (Nữ)",
               "score": 24.42,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "C00 (Nữ)",
               "score": 24.42,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             },
             {
               "year": 2026,
               "block": "D01 (Nữ)",
               "score": 24.42,
-              "method": "THPT + ĐGNL BCA"
+              "method": "Xét tuyển tổng hợp"
             }
           ]
         },
@@ -63220,91 +62998,91 @@
       ]
     },
     {
-      "code": "CKC",
-      "name": "Cao đẳng Kỹ thuật Cao Thắng",
-      "type": "Công lập (Cao đẳng)",
-      "location": "TP.HCM",
-      "majors": [
-        {
-          "code": "CKC-DDT",
-          "name": "Công nghệ kỹ thuật điện, điện tử",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 32.0,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "CKC-TDH",
-          "name": "Công nghệ kỹ thuật điều khiển và tự động hóa",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 31.0,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "CKC-CDT",
-          "name": "Công nghệ kỹ thuật cơ điện tử",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 30.0,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "CKC-CK",
-          "name": "Công nghệ kỹ thuật cơ khí",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 29.5,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "CKC-BD",
-          "name": "Công nghệ kỹ thuật bán dẫn và vi mạch",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 28.0,
-              "method": "THPT"
-            }
-          ]
-        },
-        {
-          "code": "CKC-KT",
-          "name": "Kế toán tin học (Kế toán doanh nghiệp)",
-          "quota": null,
-          "scores": [
-            {
-              "year": 2026,
-              "block": "Toán x2 (Thang 40)",
-              "score": 20.0,
-              "method": "THPT"
-            }
-          ]
-        }
+  "code": "CKC",
+  "name": "Cao đẳng Kỹ thuật Cao Thắng",
+  "type": "Công lập",
+  "location": "TP.HCM",
+  "majors": [
+    {
+      "code": "CKC-DDT",
+      "name": "Công nghệ kỹ thuật điện, điện tử",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 32.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 24.5, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 22.5, "method": "Học bạ" },
+        { "year": 2025, "block": "ĐGNL V-ACT (Thang 1200)", "score": 500, "method": "Xét tuyển tổng hợp" },
+        { "year": 2024, "block": "Toán x2 (Thang 40)", "score": 21.5, "method": "Học bạ" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 22.0, "method": "THPT" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 24.0, "method": "Học bạ" }
       ]
     },
+    {
+      "code": "CKC-TDH",
+      "name": "Công nghệ kỹ thuật điều khiển và tự động hóa",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 31.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 27.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 24.5, "method": "Học bạ" },
+        { "year": 2025, "block": "ĐGNL V-ACT (Thang 1200)", "score": 500, "method": "Xét tuyển tổng hợp" },
+        { "year": 2024, "block": "Toán x2 (Thang 40)", "score": 22.5, "method": "Học bạ" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 23.5, "method": "THPT" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 25.0, "method": "Học bạ" }
+      ]
+    },
+    {
+      "code": "CKC-CDT",
+      "name": "Công nghệ kỹ thuật cơ điện tử",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 30.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 27.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 23.0, "method": "Học bạ" },
+        { "year": 2025, "block": "ĐGNL V-ACT (Thang 1200)", "score": 500, "method": "Xét tuyển tổng hợp" },
+        { "year": 2024, "block": "Toán x2 (Thang 40)", "score": 22.5, "method": "Học bạ" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 23.0, "method": "THPT" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 23.0, "method": "Học bạ" }
+      ]
+    },
+    {
+      "code": "CKC-CK",
+      "name": "Công nghệ kỹ thuật cơ khí",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 29.5, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 29.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 25.0, "method": "Học bạ" },
+        { "year": 2025, "block": "ĐGNL V-ACT (Thang 1200)", "score": 650, "method": "Xét tuyển tổng hợp" },
+        { "year": 2024, "block": "Toán x2 (Thang 40)", "score": 24.0, "method": "Học bạ" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 24.0, "method": "THPT" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 27.5, "method": "Học bạ" }
+      ]
+    },
+    {
+      "code": "CKC-BD",
+      "name": "Công nghệ kỹ thuật bán dẫn và vi mạch",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 28.0, "method": "THPT" }
+      ]
+    },
+    {
+      "code": "CKC-KT",
+      "name": "Kế toán tin học (Kế toán doanh nghiệp)",
+      "quota": null,
+      "scores": [
+        { "year": 2026, "block": "Toán x2 (Thang 40)", "score": 20.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 16.0, "method": "THPT" },
+        { "year": 2025, "block": "Toán x2 (Thang 40)", "score": 20.0, "method": "Học bạ" },
+        { "year": 2025, "block": "ĐGNL V-ACT (Thang 1200)", "score": 500, "method": "Xét tuyển tổng hợp" },
+        { "year": 2024, "block": "Toán x2 (Thang 40)", "score": 20.0, "method": "Học bạ" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 20.0, "method": "THPT" },
+        { "year": 2023, "block": "Toán x2 (Thang 40)", "score": 20.0, "method": "Học bạ" }
+      ]
+    }
+  ]
+},
     {
       "code": "CD-KTTT",
       "name": "Cao đẳng Kỹ thuật Thông tin (Quân đội)",
