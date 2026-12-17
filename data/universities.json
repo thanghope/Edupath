@@ -47850,23 +47850,44 @@
             }
           ]
         },
-        {
+       {
           "code": "HCMUT-3",
           "name": "Công nghệ thông tin",
           "quota": 111,
-          "scores": []
+          "scores": [
+            {
+              "year": 2025,
+              "method": "THPT",
+              "block": "A00; A01",
+              "score": 82.00
+            }
+          ]
         },
         {
           "code": "HCMUT-4",
           "name": "Kỹ thuật phần mềm",
           "quota": 110,
-          "scores": []
+          "scores": [
+            {
+              "year": 2025,
+              "method": "THPT",
+              "block": "A00; A01",
+              "score": 82.00
+            }
+          ]
         },
         {
           "code": "HCMUT-5",
           "name": "Trí tuệ nhân tạo",
           "quota": 134,
-          "scores": []
+          "scores": [
+            {
+              "year": 2025,
+              "method": "THPT",
+              "block": "A00; A01",
+              "score": 83.00
+            }
+          ]
         },
         {
           "code": "HCMUT-6",
