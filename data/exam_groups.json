@@ -73,5 +73,10 @@
         "name": "Khối X26",
         "subjects": ["Toán", "Tiếng Anh", "Tin Học"],
         "subject_codes": ["toan", "anh", "tin"]
+    },
+    "M00": {
+        "name": "Khối M00",
+        "subjects": ["Toán", "Ngữ văn", "Năng khiếu"],
+        "subject_codes": ["toan", "van", "nang-khieu"]
     }
 }
