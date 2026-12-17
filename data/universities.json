@@ -7091,42 +7091,43 @@
         "note": "Thang điểm 30."
       },
       {
-        "code": "QHS-10",
-        "officialCode": "QHS10 (nhóm GD5: 2023-2024)",
-        "name": "Giáo dục Mầm non",
-        "quota": null,
-        "scores": [
-          {
-            "year": 2023,
-            "block": "M00",
-            "score": 25.39,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2024,
-            "block": "M00",
-            "score": 27.85,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2025,
-            "block": "M00",
-            "score": 27.8,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          },
-          {
-            "year": 2026,
-            "block": "M00",
-            "score": 25.85,
-            "method": "THPT + Năng khiếu",
-            "blockEstimated": true
-          }
-        ],
-        "note": "Thang điểm 30."
-      },
+  "code": "QHS09",
+  "officialCode": "7140201 (QHS09 từ 2025; nhóm GD5: 2023-2024)",
+  "name": "Giáo dục Mầm non",
+  "quota": 150,
+  "scores": [
+    {
+      "year": 2023,
+      "block": "A00; B00; C00; D01",
+      "score": 25.39,
+      "method": "THPT (không thi năng khiếu)",
+      "blockEstimated": false
+    },
+    {
+      "year": 2024,
+      "block": "A00; B00; C00; D01",
+      "score": 27.85,
+      "method": "THPT (không thi năng khiếu)",
+      "blockEstimated": false
+    },
+    {
+      "year": 2025,
+      "block": "A00; B00; C00; D01",
+      "score": 27.8,
+      "method": "THPT / Quy đổi chung (không thi năng khiếu)",
+      "blockEstimated": false
+    },
+    {
+      "year": 2026,
+      "block": "A00; C00; C01; C02; C03; C04; D01; D04",
+      "score": 25.85,
+      "method": "THPT / Quy đổi chung (không thi năng khiếu)",
+      "blockEstimated": false
+    }
+  ],
+  "note": "Thang điểm 30. Ngành này tại QHS xét tuyển văn hóa thuần túy (kết hợp bài thi ĐGNL HSA với các mã tổ hợp Q01–Q10, Q21), không tổ chức thi năng khiếu khối M. Mã QHS10 là Giáo dục Tiểu học."
+},
+
       {
         "code": "QHS-11",
         "officialCode": "QHS11 (nhóm GD3: 2023-2024)",
